@@ -1,6 +1,6 @@
 # Oopsy Garden, episode 1: Just One Drop
 
-A 60-second pilot in twelve shots for a 3D children's series. `animatic.mp4` is the timed version with temp sound; `index.html` is the full page with copyable prompts.
+A 60-second pilot in twelve shots for a 3D children's series. `animatic.mp4` is the film with temp music; `index.html` is the full page with copyable prompts.
 
 ## Characters
 
@@ -66,21 +66,21 @@ Follows anything that shines. The lights glow brighter with excitement and go di
 
 ## Storyboard
 
-### Shot 1: Muddy paws (0:00 to 0:05)
+### Shot 1: A bathtub! (0:00 to 0:05)
 
 ![Shot 1](panels/panel_01.jpg)
 
-Munchkin trots in splashed with mud, spots the tub under the Rainbow Tree and points.
+Munchkin trots in, spots the tub under the Rainbow Tree and lights up.
 
 - Camera: Wide, eye level. Slow push in.
-- Sound: Squelchy steps, birds
+- Sound: Quick steps, birds
 - Munchkin: "Wah, bak mandi!" (Wow, a bathtub!)
 
 ### Shot 2: One drop (0:05 to 0:11)
 
 ![Shot 2](panels/panel_02.jpg)
 
-Pebblepuff raises one stubby arm over the bottle. Munchkin nods without listening.
+Pebblepuff gives the rule. Munchkin only has eyes for the bottle.
 
 - Camera: Medium two-shot across the tub. Still.
 - Sound: Music thins out for Pebblepuff's line
@@ -90,9 +90,9 @@ Pebblepuff raises one stubby arm over the bottle. Munchkin nods without listenin
 
 ![Shot 3](panels/panel_03.jpg)
 
-Munchkin hugs the bottle and checks whether Pebblepuff is looking. Pebblepuff has turned away.
+Munchkin rubs both paws together, ears down, eyes on the soap.
 
-- Camera: Close-up on Munchkin, Pebblepuff soft in the background.
+- Camera: Close-up on Munchkin and the bottle.
 - Sound: Sly pizzicato
 - Munchkin: "Satu tetes... atau semuanya?" (One drop... or all of it?)
 
@@ -109,7 +109,7 @@ The whole bottle goes in: glug, glug, glug. The first bubbles float up.
 
 ![Shot 5](panels/panel_05.jpg)
 
-Clean, eyes shut, arms up, a blob of foam on his head.
+In the bath at last, all smiles, a blob of foam on top.
 
 - Camera: Medium front-on. Slow push in.
 - Sound: Music peaks, bubble pops
@@ -149,7 +149,7 @@ One creak, and the tub tips and shoots off across the soapy grass.
 
 ![Shot 9](panels/panel_09.jpg)
 
-Chillybean toboggans down the foam trail behind the tub. Giggleblossom flies above, appalled. Splashyfin blows more bubbles.
+Chillybean belly-slides down the foam trail behind the tub. Splashyfin blows an even bigger bubble.
 
 - Camera: Tracking, medium-wide.
 - Sound: Sliding squeak, Chillybean's cheer
@@ -159,7 +159,7 @@ Chillybean toboggans down the foam trail behind the tub. Giggleblossom flies abo
 
 ![Shot 10](panels/panel_10.jpg)
 
-The tub bumps into Pebblepuff and stops dead. Foam flies everywhere. Pebblepuff blinks.
+The tub bumps into Pebblepuff and stops dead. Foam flies everywhere. Pebblepuff only smiles.
 
 - Camera: Medium side-on. The camera stops with the tub.
 - Sound: Soft bonk, one-second hush, patter of foam
@@ -168,7 +168,7 @@ The tub bumps into Pebblepuff and stops dead. Foam flies everywhere. Pebblepuff 
 
 ![Shot 11](panels/panel_11.jpg)
 
-Foam beard on Munchkin, foam hat on Pebblepuff. Munchkin says sorry. Pebblepuff's stone face softens.
+A foam hat each. Munchkin says sorry. Pebblepuff has already forgiven it.
 
 - Camera: Close two-shot. Still, let the faces work.
 - Sound: Music returns, solo ukulele
@@ -179,7 +179,7 @@ Foam beard on Munchkin, foam hat on Pebblepuff. Munchkin says sorry. Pebblepuff'
 
 ![Shot 12](panels/panel_12.jpg)
 
-The six friends wave to the viewer, tub behind them, bubbles rising.
+Munchkin gets a proper bath, with just a little foam, and the friends gather round to say goodbye.
 
 - Camera: Wide, eye level. Slow pull back.
 - Sound: Theme tag, last bubble pops on the final beat
@@ -198,4 +198,4 @@ The six friends wave to the viewer, tub behind them, bubbles rising.
 
 ## Rebuild the images
 
-The cast and set are modelled in `build.py`; its header has the commands. `poses.py` renders the second key poses, and `animatic/` holds the hyperframes film (`film.py` writes its `index.html`) and the soundtrack script. `cast.blend` opens in Blender 5.3 or later.
+The characters are cut from the source clips and layered over the village from the first clip. In `animatic/`: `props.py` renders the tub, foam and bottle in Blender, `mjob.py` cuts out the characters, `plate.py` empties the village, `sr.py` sharpens the clips, `comp.py` and `shots.py` build the twelve shots, `snd.py` makes the soundtrack and `film.py` writes the hyperframes composition. The source clips and model files are not in the repo. `build.py`, `poses.py` and `cast.blend` hold the earlier Blender stand-ins; only the tub, foam and bottle are still used.

@@ -17,31 +17,20 @@ body=[]; tl=[]
 def img(id,src,cls=""): return f'<img id="{id}" class="fr {cls}" src="assets/img/{src}.jpg" alt="">'
 for i,(ims,cam,subs) in enumerate(S):
     n=i+1; t0=O+st[i]; d=st[i+1]-st[i]
-    body.append(f'<div id="shot{n}" class="clip scene" data-start="{t0}" data-duration="{d}" data-track-index="0"><div id="cam{n}" class="cam">'+"".join(img(f"s{n}p{k}",s) for k,(s,_) in enumerate(ims))+'</div></div>')
-    a,b,c,e,f,g=cam; ease="power1.inOut" if n not in(8,9) else "none"
-    tl.append(f'tl.fromTo("#cam{n}",{{scale:{a},x:{b},y:{c}}},{{scale:{e},x:{f},y:{g},duration:{d},ease:"{ease}"}},{t0});')
-    for k,(s,at) in enumerate(ims):
-        if k: # the new pose appears on top, with a small squash on the beat
-            tl.append(f'tl.set("#s{n}p{k}",{{opacity:1}},{t0+at});')
-            if n!=12: tl.append(f'tl.fromTo("#s{n}p{k}",{{scaleX:1.025,scaleY:.975}},{{scaleX:1,scaleY:1,duration:.42,ease:"elastic.out(1,.45)"}},{t0+at});')
-        else: tl.append(f'tl.set("#s{n}p0",{{opacity:1}},0);')
     for k,(x,y,w,a1,b1) in enumerate(subs):
         q=f"sub{n}_{k}"; z=f'{html.escape(a1)}'
         body.append(f'<div id="{q}" class="clip sub" data-start="{t0+x:.2f}" data-duration="{y-x:.2f}" data-track-index="2"><p id="{q}t" class="w{w}"><b>{z}</b><span>{html.escape(b1)}</span></p></div>')
         tl.append(f'tl.fromTo("#{q}t",{{y:16,opacity:0}},{{y:0,opacity:1,duration:.18,ease:"power2.out"}},{t0+x:.2f});')
-# sliding shake (8), bonk (10), rumble (6)
-for n,a0,cnt,amp in ((8,1.2,16,7),(9,1.3,14,4),(10,.9,6,12),(6,1.8,14,3)):
-    t0=O+st[n-1]+a0
-    for k in range(cnt): tl.append(f'tl.set("#shot{n}",{{y:{amp*(1-k/cnt)*(-1)**k:.1f}}},{t0+k*.083:.3f});')
-    tl.append(f'tl.set("#shot{n}",{{y:0}},{t0+cnt*.083:.3f});')
+def vid(id,src,a,d,cls=""): return f'<video id="{id}" class="clip scene {cls}" muted playsinline src="assets/story/{src}.mp4" data-start="{a}" data-duration="{d}" data-track-index="0"></video>'
+body.append(vid("story","story",O,60))
 letters="".join(f'<i id="L{k}" style="color:{c or "#fff"}">{ch if c else "&nbsp;"}</i>' for k,(ch,c) in enumerate(zip("Oopsy Garden",("#F39A2B","#F2688F","#2FA3A6","#6FA23A","#B07BE0","","#6FA23A","#F39A2B","#F2688F","#4C86C6","#B07BE0","#2FA3A6"))))
 for k in range(12): tl.append(f'tl.fromTo("#L{k}",{{y:-260,rotation:{(-1)**k*14}}},{{y:0,rotation:0,duration:.6,ease:"bounce.out"}},{21.05+k*.09:.2f});')
-tl+=['tl.fromTo("#camO",{scale:1.16,y:20},{scale:1.04,y:0,duration:3,ease:"power1.out"},21);','tl.fromTo("#kk",{scale:0},{scale:1,duration:.5,ease:"back.out(2)"},22.6);',
- 'tl.fromTo("#camE",{scale:1.06},{scale:1.12,duration:2,ease:"none"},24);','tl.fromTo("#epc",{y:500,rotation:-6},{y:0,rotation:-2,duration:.55,ease:"back.out(1.4)"},24.05);',
- 'tl.fromTo("#camZ",{scale:1.0},{scale:1.05,duration:3,ease:"none"},86);','tl.fromTo("#endc",{scale:0,rotation:-4},{scale:1,rotation:0,duration:.6,ease:"back.out(1.7)"},86.1);','tl.to("#fade",{opacity:1,duration:.45,ease:"none"},88.5);','tl.set("#op0,#ep0,#en0",{opacity:1},0);']
-body.append(f'<div id="opening" class="clip scene" data-start="21" data-duration="3" data-track-index="0"><div id="camO" class="cam">{img("op0","panel_12")}</div><div class="title"><div class="big">{letters}</div><div id="kk" class="kk">Enam sahabat, satu taman</div></div></div>')
-body.append(f'<div id="episode" class="clip scene" data-start="24" data-duration="2" data-track-index="0"><div id="camE" class="cam">{img("ep0","panel_05")}</div><div class="mid"><div id="epc" class="card"><small>Episode 1</small><strong>Satu Tetes Saja</strong><em>Just One Drop</em></div></div></div>')
-body.append(f'<div id="ending" class="clip scene" data-start="86" data-duration="3" data-track-index="0"><div id="camZ" class="cam">{img("en0","pose_12b")}</div><div class="mid"><div id="endc" class="card"><strong>Sampai jumpa!</strong><em>Episode 2: Pai Panas</em></div></div><div id="fade"></div></div>')
+tl+=['tl.fromTo("#kk",{scale:0},{scale:1,duration:.5,ease:"back.out(2)"},22.6);',
+ 'tl.fromTo("#epc",{y:500,rotation:-6},{y:0,rotation:-2,duration:.55,ease:"back.out(1.4)"},24.05);',
+ 'tl.fromTo("#endc",{scale:0,rotation:-4},{scale:1,rotation:0,duration:.6,ease:"back.out(1.7)"},86.1);','tl.to("#fade",{opacity:1,duration:.45,ease:"none"},88.5);','tl.set("#fade",{opacity:0},0);']
+body.append(f'{vid("opv","op",21,3)}<div id="opening" class="clip scene" data-start="21" data-duration="3" data-track-index="1"><div class="title"><div class="big">{letters}</div><div id="kk" class="kk">Enam sahabat, satu taman</div></div></div>')
+body.append(f'{vid("epv","ep",24,2)}<div id="episode" class="clip scene" data-start="24" data-duration="2" data-track-index="1"><div class="mid"><div id="epc" class="card"><small>Episode 1</small><strong>Satu Tetes Saja</strong><em>Just One Drop</em></div></div></div>')
+body.append(f'{vid("env","en",86,3)}<div id="ending" class="clip scene" data-start="86" data-duration="3" data-track-index="1"><div class="mid"><div id="endc" class="card"><strong>Sampai jumpa!</strong><em>Episode 2: Pai Panas</em></div></div><div id="fade"></div></div>')
 CUT=[0,3.25,6,9.875,13.25,17.375,21] # cut points follow the narrator, whose take starts at 0.15 s
 INTRO=[("munchkin","Munchkin","#B85F0E",1.42,"Selalu lapar!","Always hungry!"),("chillybean","Chillybean","#C8342E",4.5,"Suka meluncur!","Loves to slide!"),
  ("giggleblossom","Giggleblossom","#D0406B",7.55,"Tawanya bikin bunga mekar!","Her giggle makes flowers bloom!"),("splashyfin","Splashyfin","#1F8285",11.35,"Jago bikin gelembung!","The best bubble maker!"),
@@ -51,7 +40,7 @@ for i,(k,nm,c,at,tr,en) in enumerate(INTRO):
     body.append(f'<video id="cl{i}" class="clip scene" muted playsinline src="assets/clips/{k}.mp4" data-start="{a}" data-duration="{d}" data-track-index="0"></video><div id="nm{i}" class="clip nm" data-start="{a}" data-duration="{d}" data-track-index="2"><p id="nm{i}t" style="background:{c}">{nm}</p><div id="tr{i}" class="tr"><b>{tr}</b><span>{en}</span></div></div>')
     tl.append(f'tl.fromTo("#nm{i}t",{{scale:0,rotation:{(-1)**i*8}}},{{scale:1,rotation:{(-1)**i*-2},duration:.35,ease:"back.out(2.2)"}},{a+.4:.2f});')
     tl.append(f'tl.fromTo("#tr{i}",{{y:40,opacity:0}},{{y:0,opacity:1,duration:.25,ease:"back.out(1.6)"}},{at:.2f});')
-open("hf/index.html","w").write(f'''<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Oopsy Garden, episode 1 animatic</title><script src="assets/gsap.min.js"></script><style>
+open("hf/index.html","w").write(f'''<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Oopsy Garden, episode 1</title><script src="assets/gsap.min.js"></script><style>
 @font-face{{font-family:Baloo;font-weight:600;src:url(assets/fonts/baloo-2-latin-600-normal.woff2)}}@font-face{{font-family:Baloo;font-weight:800;src:url(assets/fonts/baloo-2-latin-800-normal.woff2)}}
 *{{margin:0;box-sizing:border-box}}html,body{{width:1280px;height:720px;overflow:hidden;background:#000}}#root{{position:relative;width:1280px;height:720px;overflow:hidden;font-family:Baloo}}
 .scene,.cam,.fr{{position:absolute;inset:0;width:1280px;height:720px}}.scene{{overflow:visible}}.fr{{inset:-14px -25px;width:1330px;height:748px;opacity:0;transform-origin:50% 80%}}
