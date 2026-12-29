@@ -4,7 +4,7 @@ from matte import sess,alpha
 U='clips'
 def src(k): return glob.glob(f'{U}/*{k}*.mp4')[0]
 J={'cubA':('gemini',0,2.5,(0,150,760,570)),'cubB':('gemini',6.3,9.7,None),'cubC':('gemini',9.9,15.1,None),'cubD':('gemini',20.3,21.5,None),'cubE':('gemini',23.2,25.3,None),'cubF':('gemini',25.8,30.1,None),'cubG':('gemini',31.8,35.0,(0,240,520,480)),
- 'chilly':('Chillybean',0,5,None),'chilly2':('Chillybean',2,5,None),'giggle':('Giggleblossom',0,5,None),'splash':('Splashyfin',0,5,None),'pebble':('Pebblepuff',0,1.2,None),'sparkle':('Sparklebug',0,5,None)}
+ 'chilly':('Chillybean',0,5,None),'munch':('Munchkin',0,5,None),'pebble2':('Pebblepuff',1.0,5,None),'cubH':('gemini',2.9,6.3,None),'cubI':('gemini',15.1,20.3,None),'cubJ':('gemini',30.0,31.0,None),'chilly2':('Chillybean',2,5,None),'giggle':('Giggleblossom',0,5,None),'splash':('Splashyfin',0,5,None),'pebble':('Pebblepuff',0,1.2,None),'sparkle':('Sparklebug',0,5,None)}
 s=sess('biref',4)
 for n in [q for q in sys.argv[1:] if not os.path.exists(f'cut/{q}/ok')]:
     k,t0,t1,box=J[n]; c=cv2.VideoCapture(src(k)); fps=24; a,b=int(t0*fps),int(t1*fps); c.set(1,a); F=[]

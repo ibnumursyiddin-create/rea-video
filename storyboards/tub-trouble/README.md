@@ -1,6 +1,6 @@
 # Oopsy Garden, episode 1: Just One Drop
 
-A 60-second pilot in twelve shots for a 3D children's series. `animatic.mp4` is the film with temp music; `index.html` is the full page with copyable prompts.
+A 3-minute pilot in 24 shots for a 3D children's series. `animatic.mp4` is the film; `index.html` is the full page with copyable prompts.
 
 ## Characters
 
@@ -40,7 +40,7 @@ Sees trouble coming from above and says so, usually one second too late. When sh
 
 Can blow a bubble bigger than the whole gang. Turns any mess into a show, then pops it at the wrong moment.
 
-- Voice: Bubbly, with a pop on hard sounds. No lines yet in episode 1.
+- Voice: Bubbly, with a pop on hard sounds.
 - Always keep: Round teal body, white belly, rainbow fins on the back and sides, curled tail, bubble rings on the forehead, rosy cheeks.
 - Prompt: Splashyfin, a round teal fish standing on two small feet, white belly, rainbow striped fins, curled tail with a rainbow fin, bubble-ring markings, big dark blue eyes, rosy cheeks
 
@@ -60,126 +60,247 @@ Gives the warning in as few words as possible. Hard to push, but rolls like a ba
 
 Follows anything that shines. The lights glow brighter with excitement and go dim when Sparklebug is scared.
 
-- Voice: A hum that turns into a giggle. No lines yet in episode 1.
+- Voice: A hum that turns into a giggle.
 - Always keep: Chubby yellow body, teal stripes and paws, cream belly, glowing round antennae and a glowing tail, small see-through wings. Hovers.
 - Prompt: Sparklebug, a chubby yellow bug hovering in the air, teal stripes and paws, cream belly, two antennae ending in glowing golden globes, a glowing globe tail, small translucent wings
 
 ## Storyboard
 
-### Shot 1: A bathtub! (0:00 to 0:05)
+### Shot 1: Berry feast (at 0:28, 6.0 s)
 
 ![Shot 1](panels/panel_01.jpg)
 
-Munchkin trots in, spots the tub under the Rainbow Tree and lights up.
+Munchkin sniffs out a berry bush and eats every berry in reach.
 
 - Camera: Wide, eye level. Slow push in.
-- Sound: Quick steps, birds
-- Munchkin: "Wah, bak mandi!" (Wow, a bathtub!)
+- Sound: Leaves, three soft munches
+- Munchkin: "Nyam, nyam! Beri ini manis sekali!" (Yum, yum! These berries are so sweet!)
 
-### Shot 2: One drop (0:05 to 0:11)
+### Shot 2: Sticky paws (at 0:34, 4.3 s)
 
 ![Shot 2](panels/panel_02.jpg)
+
+Paws stuck together, ears down. Time for a wash.
+
+- Camera: Close-up on Munchkin.
+- Sound: Two sticky squeaks
+- Munchkin: "Aduh! Tanganku lengket semua." (Oh no! My paws are all sticky.)
+
+### Shot 3: A bathtub! (at 0:39, 6.1 s)
+
+![Shot 3](panels/panel_03.jpg)
+
+Munchkin trots in, spots the tub under the Rainbow Tree and lights up.
+
+- Camera: Wide, then a cut to medium.
+- Sound: Quick steps, birds
+- Munchkin: "Wah, ada bak mandi!" (Wow, a bathtub!)
+
+### Shot 4: The water is warm (at 0:45, 5.3 s)
+
+![Shot 4](panels/panel_04.jpg)
+
+Splashyfin floats up beside the tub and invites Munchkin in.
+
+- Camera: Medium two-shot across the tub.
+- Sound: Small bubbles
+- Splashyfin: "Airnya hangat! Ayo, mandi!" (The water is warm! Come on, bath time!)
+
+### Shot 5: One drop (at 0:50, 5.5 s)
+
+![Shot 5](panels/panel_05.jpg)
 
 Pebblepuff gives the rule. Munchkin only has eyes for the bottle.
 
 - Camera: Medium two-shot across the tub. Still.
-- Sound: Music thins out for Pebblepuff's line
+- Sound: Music thins out
 - Pebblepuff: "Sabunnya satu tetes saja." (Just one drop of soap.)
 
-### Shot 3: The idea (0:11 to 0:15)
+### Shot 6: Remember! (at 0:56, 4.3 s)
 
-![Shot 3](panels/panel_03.jpg)
+![Shot 6](panels/panel_06.jpg)
+
+Giggleblossom pops up to say it once more, just to be sure.
+
+- Camera: Close-up on Giggleblossom.
+- Sound: Bell twinkle
+- Giggleblossom: "Ingat, ya! Satu tetes!" (Remember! One drop!)
+
+### Shot 7: Plip (at 1:00, 8.3 s)
+
+![Shot 7](panels/panel_07.jpg)
+
+One drop goes in. One tiny puff comes out. Munchkin is not impressed.
+
+- Camera: Medium, slightly high. Hold.
+- Sound: A single plink, then silence
+- Munchkin: "Satu tetes. Tes!" (One drop. Plip!)
+- Munchkin: "Hah? Busanya cuma sedikit!" (Huh? That is hardly any foam!)
+
+### Shot 8: The idea (at 1:08, 5.3 s)
+
+![Shot 8](panels/panel_08.jpg)
 
 Munchkin rubs both paws together, ears down, eyes on the soap.
 
 - Camera: Close-up on Munchkin and the bottle.
-- Sound: Sly pizzicato
-- Munchkin: "Satu tetes... atau semuanya?" (One drop... or all of it?)
+- Sound: Sly marimba
+- Munchkin: "Kalau semuanya, pasti lebih seru!" (All of it must be even more fun!)
 
-### Shot 4: All of it (0:15 to 0:19)
+### Shot 9: All of it (at 1:14, 4.8 s)
 
-![Shot 4](panels/panel_04.jpg)
+![Shot 9](panels/panel_09.jpg)
 
-The whole bottle goes in: glug, glug, glug. The first bubbles float up.
+The whole bottle goes in: glug, glug, glug.
 
 - Camera: Medium, slightly high. Hold.
 - Sound: Three glugs, each lower
 
-### Shot 5: Best bath ever (0:19 to 0:24)
-
-![Shot 5](panels/panel_05.jpg)
-
-In the bath at last, all smiles, a blob of foam on top.
-
-- Camera: Medium front-on. Slow push in.
-- Sound: Music peaks, bubble pops
-- Munchkin: "Enak sekali!" (This feels so good!)
-
-### Shot 6: It isn't stopping (0:24 to 0:28)
-
-![Shot 6](panels/panel_06.jpg)
-
-Foam climbs over the rim. The smile goes first, then the ears.
-
-- Camera: Same framing as the last shot, so the foam is the only change.
-- Sound: Music stops. Low foamy rumble
-- Munchkin: "Eh... eh?" (Uh... uh?)
-
-### Shot 7: Foam mountain (0:28 to 0:33)
-
-![Shot 7](panels/panel_07.jpg)
-
-Only Munchkin's head is left on top. Five friends stare up.
-
-- Camera: Wide, low. The mountain fills the centre.
-- Sound: Rising whistle, then a comic beat of silence
-- Giggleblossom: "Terlalu banyak!" (Too much!)
-
-### Shot 8: The tub slides (0:33 to 0:37)
-
-![Shot 8](panels/panel_08.jpg)
-
-One creak, and the tub tips and shoots off across the soapy grass.
-
-- Camera: Low side angle, tracking with the tub.
-- Sound: Creak, whoosh, squeaking wood
-- Munchkin: "Tolooong!" (Heeelp!)
-
-### Shot 9: Again! Again! (0:37 to 0:42)
-
-![Shot 9](panels/panel_09.jpg)
-
-Chillybean belly-slides down the foam trail behind the tub. Splashyfin blows an even bigger bubble.
-
-- Camera: Tracking, medium-wide.
-- Sound: Sliding squeak, Chillybean's cheer
-- Chillybean: "Lagi! Lagi!" (Again! Again!)
-
-### Shot 10: Pebblepuff does not move (0:42 to 0:46)
+### Shot 10: King of foam (at 1:19, 7.1 s)
 
 ![Shot 10](panels/panel_10.jpg)
 
-The tub bumps into Pebblepuff and stops dead. Foam flies everywhere. Pebblepuff only smiles.
+In the bath at last, all smiles, with a crown of foam.
 
-- Camera: Medium side-on. The camera stops with the tub.
-- Sound: Soft bonk, one-second hush, patter of foam
+- Camera: Medium front-on. Slow push in.
+- Sound: Music peaks, bubble pops
+- Munchkin: "Enak sekali! Aku raja busa!" (This feels so good! I am the foam king!)
 
-### Shot 11: A little is enough (0:46 to 0:54)
+### Shot 11: It isn't stopping (at 1:26, 6.1 s)
 
 ![Shot 11](panels/panel_11.jpg)
 
-A foam hat each. Munchkin says sorry. Pebblepuff has already forgiven it.
+Foam climbs over the rim. The smile goes first, then the ears.
 
-- Camera: Close two-shot. Still, let the faces work.
-- Sound: Music returns, solo ukulele
-- Munchkin: "Maaf, ya. Sedikit saja sudah cukup." (I'm sorry. A little is enough.)
-- Pebblepuff: "Topinya bagus." (Nice hat.)
+- Camera: Same framing as the bath, so the foam is the only change.
+- Sound: Music stops. Low foamy rumble
+- Munchkin: "Eh? Kok busanya tidak berhenti?" (Uh? Why is the foam not stopping?)
 
-### Shot 12: Wave goodbye (0:54 to 1:00)
+### Shot 12: Snow! (at 1:32, 5.5 s)
 
 ![Shot 12](panels/panel_12.jpg)
 
-Munchkin gets a proper bath, with just a little foam, and the friends gather round to say goodbye.
+Chillybean thinks winter has come early and jumps for joy.
+
+- Camera: Medium, low.
+- Sound: Icy little bells
+- Chillybean: "Salju! Ada salju!" (Snow! It is snow!)
+
+### Shot 13: Foam mountain (at 1:37, 7.3 s)
+
+![Shot 13](panels/panel_13.jpg)
+
+Only Munchkin's head is left on top. Giggleblossom sets Chillybean straight.
+
+- Camera: Wide, low. The mountain fills the centre.
+- Sound: Rising whistle, then pops
+- Giggleblossom: "Bukan salju! Itu busa! Terlalu banyak!" (Not snow! It is foam! Too much!)
+
+### Shot 14: A light in the foam (at 1:45, 6.8 s)
+
+![Shot 14](panels/panel_14.jpg)
+
+Something glows inside the foam. Sparklebug rises out of it.
+
+- Camera: Medium, still.
+- Sound: Soft twinkles
+- Sparklebug: "Halo? Aku ada di dalam busa!" (Hello? I am inside the foam!)
+
+### Shot 15: The tub slides (at 1:51, 6.3 s)
+
+![Shot 15](panels/panel_15.jpg)
+
+One creak, and the tub shoots off across the soapy grass.
+
+- Camera: Low side angle, tracking with the tub.
+- Sound: Creak, whoosh, squeaking wood
+- Munchkin: "Tolong! Bak mandinya jalan sendiri!" (Help! The tub is moving on its own!)
+
+### Shot 16: Again! Again! (at 1:58, 6.1 s)
+
+![Shot 16](panels/panel_16.jpg)
+
+Chillybean belly-slides down the foam trail. Splashyfin blows an even bigger bubble.
+
+- Camera: Tracking, medium-wide.
+- Sound: Sliding squeak, a cheer
+- Chillybean: "Lagi! Lagi!" (Again! Again!)
+
+### Shot 17: Look out! (at 2:04, 4.5 s)
+
+![Shot 17](panels/panel_17.jpg)
+
+Giggleblossom flies alongside on a puff of foam, shouting ahead.
+
+- Camera: Tracking, medium.
+- Sound: Rushing wind
+- Giggleblossom: "Awas! Awas di depan!" (Look out! Look out ahead!)
+
+### Shot 18: I am coming (at 2:08, 5.3 s)
+
+![Shot 18](panels/panel_18.jpg)
+
+Pebblepuff says three calm words, curls up and rolls.
+
+- Camera: Medium, then tracking.
+- Sound: Slow music doubles in speed, stony rumble
+- Pebblepuff: "Tenang. Aku datang." (Stay calm. I am coming.)
+
+### Shot 19: Pebblepuff does not move (at 2:14, 4.5 s)
+
+![Shot 19](panels/panel_19.jpg)
+
+The tub bumps into Pebblepuff and stops dead. Foam flies everywhere.
+
+- Camera: Medium side-on. The camera stops with the tub.
+- Sound: Soft bonk, a short hush, patter of foam
+
+### Shot 20: Sorry (at 2:18, 9.5 s)
+
+![Shot 20](panels/panel_20.jpg)
+
+A foam hat each. Munchkin owns up. Pebblepuff has already forgiven it.
+
+- Camera: Close two-shot. Still, let the faces work.
+- Sound: Music returns, solo ukulele
+- Munchkin: "Maaf, ya. Aku tidak mendengarkan." (I am sorry. I did not listen.)
+- Pebblepuff: "Tidak apa-apa. Topinya bagus." (That is all right. Nice hat.)
+
+### Shot 21: All together (at 2:28, 7.8 s)
+
+![Shot 21](panels/panel_21.jpg)
+
+Five friends pitch in. The foam shrinks and floats away as bubbles.
+
+- Camera: Wide, still.
+- Sound: Whooshes, a stream of pops
+- Splashyfin: "Ayo, kita bereskan bersama-sama!" (Come on, let us clean up together!)
+
+### Shot 22: One drop, again (at 2:36, 7.1 s)
+
+![Shot 22](panels/panel_22.jpg)
+
+The same drop as before. This time Munchkin waits, and the foam comes.
+
+- Camera: Same framing as the first drop.
+- Sound: A single plink, then soft pops
+- Munchkin: "Kali ini, satu tetes saja." (This time, just one drop.)
+
+### Shot 23: A little is enough (at 2:43, 6.3 s)
+
+![Shot 23](panels/panel_23.jpg)
+
+Just the right bath, with Giggleblossom and Pebblepuff beside it.
+
+- Camera: Medium front-on. Slow push in.
+- Sound: Theme returns
+- Munchkin: "Sedikit saja sudah cukup!" (A little is enough!)
+
+### Shot 24: Wave goodbye (at 2:49, 6.5 s)
+
+![Shot 24](panels/panel_24.jpg)
+
+All six friends gather around the tub to say goodbye.
 
 - Camera: Wide, eye level. Slow pull back.
 - Sound: Theme tag, last bubble pops on the final beat
@@ -198,4 +319,4 @@ Munchkin gets a proper bath, with just a little foam, and the friends gather rou
 
 ## Rebuild the images
 
-The characters are cut from the source clips and layered over the village from the first clip. In `animatic/`: `props.py` renders the tub, foam and bottle in Blender, `mjob.py` cuts out the characters, `plate.py` empties the village, `sr.py` sharpens the clips, `comp.py` and `shots.py` build the twelve shots, `snd.py` makes the soundtrack and `film.py` writes the hyperframes composition. The source clips and model files are not in the repo. `build.py`, `poses.py` and `cast.blend` hold the earlier Blender stand-ins; only the tub, foam and bottle are still used.
+The characters are cut from the source clips and layered over the village from the first clip. In `animatic/`: `props.py` renders the tub, foam and bottle in Blender, `mjob.py` cuts out the characters, `plate.py` empties the village, `sr.py` sharpens the clips, `script3.py` holds the dialogue, `rec.py` records it with the open Supertonic 3 voices and checks it with Whisper, `plan3.py` times everything, `comp3.py` with `shots.py` and `shots3.py` builds the 24 shots, `snd3.py` makes the soundtrack and `film3.py` writes the hyperframes composition. The source clips and model files are not in the repo. `build.py`, `poses.py` and `cast.blend` hold the earlier Blender stand-ins; only the tub, foam and bottle are still used.
