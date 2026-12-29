@@ -1,4 +1,4 @@
-"""Cast, set and storyboard panels for the "Tub Trouble" episode, modelled in Blender.
+"""Cast, set and storyboard panels for the "Oopsy Garden" episode, modelled in Blender.
 
 pip install bpy==5.3.1 scikit-image      (Python 3.13)
 python build.py panel 1 2 3 --out panels [--w 1280 --samples 64]

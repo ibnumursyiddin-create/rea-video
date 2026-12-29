@@ -1,7 +1,7 @@
-"""Temp soundtrack: synthesised music and effects, plus the voice takes. 77 s, 48 kHz."""
+"""Temp soundtrack: synthesised music and effects, plus the voice takes. 89 s, 48 kHz."""
 import numpy as np, subprocess, sys
 from scipy.signal import butter, sosfilt, resample
-SR=48000; D=77; O=14; N=SR*D; mus=np.zeros(N); fx=np.zeros(N); vo=np.zeros(N); r=np.random.default_rng(7)
+SR=48000; D=89; O=26; N=SR*D; mus=np.zeros(N); fx=np.zeros(N); vo=np.zeros(N); r=np.random.default_rng(7)
 def add(b,t,x,g=1.):
     i=int(t*SR); n=min(len(x),N-i)
     if n>0 and i>=0: b[i:i+n]+=x[:n]*g
@@ -30,15 +30,15 @@ def section(t0,t1,bpm,chords,mel=None,uke=.2,ma=.16,sh=.05,bs=.25):
             if m: add(mus,t,mar(m),ma)
         k+=1
 th=[79,0,76,79,84,0,83,81, 81,0,77,81,79,0,0,0, 79,0,76,79,84,0,86,88, 86,84,83,81,84,0,0,0]
-section(0,14,132,["C","F","G","C"],th,ma=.24)
-section(14,25,124,["C","Am","F","G"],[0,0,76,0,79,0,0,0,0,0,72,0,76,0,0,0])
-section(25,29,100,["Am","E"],[69,0,68,0,69,0,72,0,71,0,68,0,64,0,0,0],uke=0,sh=0,bs=.3,ma=.22)
-section(29,33,124,["F","G"],[72,0,74,0,76,0,77,0,79,0,81,0,83,0,84,0],bs=.25)
-section(33,38,132,["C","F","G"],th)
-section(47,55.95,168,["Am","F","C","G"],[69,72,76,72,69,72,77,72,67,72,76,72,67,71,74,71],sh=.09)
-section(60,68,92,["C","Am","F","G"],[0,0,0,0,72,0,76,0,0,0,0,0,69,0,72,0],sh=0,bs=.15,uke=.17)
-section(68,75.6,132,["C","F","G","C"],th,ma=.24)
-for j,n in enumerate((60,64,67,72,76)): add(mus,75.8+j*.05,pluck(n+12,1.2),.3)
+section(0,26,132,["C","F","G","C"],th,ma=.24)
+section(26,37,124,["C","Am","F","G"],[0,0,76,0,79,0,0,0,0,0,72,0,76,0,0,0])
+section(37,41,100,["Am","E"],[69,0,68,0,69,0,72,0,71,0,68,0,64,0,0,0],uke=0,sh=0,bs=.3,ma=.22)
+section(41,45,124,["F","G"],[72,0,74,0,76,0,77,0,79,0,81,0,83,0,84,0],bs=.25)
+section(45,50,132,["C","F","G"],th)
+section(59,67.95,168,["Am","F","C","G"],[69,72,76,72,69,72,77,72,67,72,76,72,67,71,74,71],sh=.09)
+section(72,80,92,["C","Am","F","G"],[0,0,0,0,72,0,76,0,0,0,0,0,69,0,72,0],sh=0,bs=.15,uke=.17)
+section(80,87.6,132,["C","F","G","C"],th,ma=.24)
+for j,n in enumerate((60,64,67,72,76)): add(mus,87.8+j*.05,pluck(n+12,1.2),.3)
 # effects
 def sweep(f0,f1,d,p=1): t=T(d); f=f0+(f1-f0)*(t/d)**p; return np.sin(6.2832*np.cumsum(f)/SR)*np.sin(np.pi*t/d)**.5
 def pop(f=900): return sweep(f,f*2.1,.05)
@@ -46,9 +46,9 @@ def whoosh(d=.5,lo=500,hi=4000): t=T(d); return filt(filt(r.normal(size=len(t)),
 def bonk(): t=T(.4); return np.sin(6.2832*(150-60*t)*t)*np.exp(-t*12)+.5*np.sin(6.2832*430*t)*np.exp(-t*28)
 def glug(f): return np.concatenate([sweep(f*.7,f*1.5,.13),np.zeros(1500),sweep(f*.8,f*1.3,.07)*.6])
 def squeak(): return sweep(1100,1900,.16)*.6
-for k in range(6): add(fx,k*1.5+.1,pop(520+k*90),.4)
-for k in range(10): add(fx,9.35+k*.09,pop(520+k*70),.22)
-add(fx,12.0,whoosh(.45),.35); add(fx,12.3,pop(700),.35)
+for k,c in enumerate((0,3.25,6,9.875,13.25,17.375)): add(fx,c,whoosh(.3),.16); add(fx,c+.42,pop(520+k*90),.3)
+for k in range(12): add(fx,21.35+k*.09,pop(520+k*70),.22)
+add(fx,24.0,whoosh(.45),.35); add(fx,24.3,pop(700),.35)
 S=lambda n:O+[0,5,11,15,19,24,28,33,37,42,46,54][n-1]
 for k in range(6): t=T(.09); add(fx,S(1)+.2+k*.36,filt(r.normal(size=len(t)),1200,"lowpass")*np.exp(-t*45),.5)
 add(fx,S(1)+2.4,pop(600),.3); add(fx,S(3)+1.5,sweep(500,900,.18),.2)
@@ -66,9 +66,10 @@ add(fx,S(9)+.1,whoosh(1.3,400,5000),.5); add(fx,S(9)+1.3,sweep(600,1500,.3),.22)
 add(fx,S(10)+.45,whoosh(.5,300,3500),.5); add(fx,S(10)+.9,bonk(),.9)
 for k in range(14): add(fx,S(10)+1.7+r.uniform(0,1.5),pop(r.uniform(300,700)),.12)
 add(fx,S(10)+2.9,pop(1200),.2); add(fx,S(11)+4.55,sweep(700,500,.12),.15)
-add(fx,S(12)+4.9,pop(1100),.5); add(fx,74.1,whoosh(.4),.3)
+add(fx,S(12)+4.9,pop(1100),.5); add(fx,86.1,whoosh(.4),.3)
 # voices: file, cut in, cut out, place, gain, pitch
-V=[("tutul1",.13,3.6,S(1)+2.55,1,1.08),("batu1",.23,4.5,S(2)+1.2,1,.94),("melati",.84,1.95,S(7)+1.75,1,1.06),("salju",.15,1.8,S(9)+1.45,1,1.22),
+V=[("intro",0,20.56,.15,1,.95),("cub2",.12,3.66,S(3)+.45,1,1.08),("cub2",4.08,5.45,S(5)+1.65,1,1.08),("cub2",5.85,6.75,S(6)+1.8,.9,1.08),
+   ("cub2",7.12,8.28,S(8)+1.45,1,1.08),("cub2",8.72,9.74,S(11)+.3,1,1.08),("cub2",9.86,11.58,S(11)+2.35,1,1.08),("tutul1",.13,3.6,S(1)+2.55,1,1.08),("batu1",.23,4.5,S(2)+1.2,1,.94),("melati",.84,1.95,S(7)+1.75,1,1.06),("salju",.15,1.8,S(9)+1.45,1,1.22),
    ("batu2",.075,2.4,S(11)+4.85,1,.94),("melati",2.52,3.97,S(12)+1.0,.8,1.06),("salju",2.29,3.78,S(12)+1.05,.75,1.22),("batu2",3.17,4.5,S(12)+1.3,.8,.94)]
 import os
 for extra in sys.argv[1:]: # name:in:out:place:gain:pitch, for takes added later
