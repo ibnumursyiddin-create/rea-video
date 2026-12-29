@@ -1,4 +1,4 @@
-"""Cast, set and storyboard panels for the "Tub Trouble" pilot, modelled in Blender.
+"""Cast, set and storyboard panels for the "Tub Trouble" episode, modelled in Blender.
 
 pip install bpy==5.3.1 scikit-image      (Python 3.13)
 python build.py panel 1 2 3 --out panels [--w 1280 --samples 64]
@@ -205,7 +205,7 @@ def bubbles(n, lo, hi, seed=1, r=(.03, .13)):
 
 
 # ---------- cast: every character faces -Y, feet on z = 0 ----------
-def tutul(loc, turn=0., tilt=0., head=(0, 0, 0), L=(.5, -.1, .55), R=(-.5, -.1, .55), eyes="open", look=(0, 0), brows=0., mth="smile", ears=0., mud=0., beard=False, wave=None, s=1., lean=0.):
+def munchkin(loc, turn=0., tilt=0., head=(0, 0, 0), L=(.5, -.1, .55), R=(-.5, -.1, .55), eyes="open", look=(0, 0), brows=0., mth="smile", ears=0., mud=0., beard=False, wave=None, s=1., lean=0.):
     """Leopard cub."""
     g = empty(loc, (lean, tilt, turn), s); O, C, D, B = map(lin, ("#EDA03A", "#F8E6BC", "#4A2A1A", "#7A4B28"))
     rng = np.random.default_rng(4)
@@ -227,12 +227,12 @@ def tutul(loc, turn=0., tilt=0., head=(0, 0, 0), L=(.5, -.1, .55), R=(-.5, -.1, 
     for sx, h in ((1, L), (-1, R)):
         a, h = A(sx * .22, -.02, .82), A(*h); m = (a + h) / 2 + A(sx * .07, .03, -.05)
         parts += [cap(a, m, .105, .1), cap(m, h, .1, .105), ell(h, (.125, .12, .115))]
-    blob("tutul_body", parts, .07, FUR(), pb, g, h=.018)
+    blob("munchkin_body", parts, .07, FUR(), pb, g, h=.018)
     T = [A(.1, .22, .3), A(.35, .42, .22), A(.62, .45, .35), A(.72, .42, .6), A(.66, .4, .78)]
     def pt(v):
         d = np.min([np.linalg.norm(v - t, axis=1) + 0 for t in T], 0); q = v[:, 2] * 1 + v[:, 0] * .8
         c = np.tile(O, (len(v), 1)); c[(np.sin(q * 26) > .35) & (v[:, 0] > .25)] = D; c[v[:, 2] > .72] = D; return c
-    blob("tutul_tail", [cap(T[i], T[i + 1], .075, .075) for i in range(4)], .04, FUR(), pt, g, h=.016)
+    blob("munchkin_tail", [cap(T[i], T[i + 1], .075, .075) for i in range(4)], .04, FUR(), pt, g, h=.016)
     for sx, h in ((1, L), (-1, R)):
         for t in (-1, 0, 1): ball(A(*h) + A(t * .055, -.108, -.045), (.014, .022, .02), INK(), g, seg=12)
         if wave == sx:
@@ -253,7 +253,7 @@ def tutul(loc, turn=0., tilt=0., head=(0, 0, 0), L=(.5, -.1, .55), R=(-.5, -.1, 
         for i in range(14):
             a = rng.uniform(.2, 2.9); p = A(.49 * math.cos(a), .42 * math.sin(a), rng.uniform(-.2, .35)); c[np.linalg.norm(v - p, axis=1) < .06] = D
         return muddy(v, c, -.15)
-    at = surf(blob("tutul_head", hp, .07, FUR(), ph, H, h=.013))
+    at = surf(blob("munchkin_head", hp, .07, FUR(), ph, H, h=.013))
     for sx in (1, -1):
         eye(at, sx * .19, .035, .108, H, look, eyes); brow(at, sx * .19, .215 + (.03 if eyes == "wide" else 0), .06, brows + .4, H, t=.018); blush(at, sx * .32, -.13, .05, H)
     ball(at(0, -.085)[0] + Vector((0, -.005, 0)), (.062, .04, .042), mat("nose", "#5B2E20", rough=.25), H)
@@ -267,76 +267,144 @@ def tutul(loc, turn=0., tilt=0., head=(0, 0, 0), L=(.5, -.1, .55), R=(-.5, -.1, 
 FUR_TUFT = lambda: mat("tuft", "#4A2A1A", rough=.7)
 
 
-def melati(loc, turn=0., L=(.34, -.08, .62), R=(-.34, -.08, .62), eyes="open", look=(0, 0), brows=0., mth="smile", head=(0, 0, 0), s=1., tilt=0.):
-    """Flower fairy; hovers, so loc z is usually above the grass."""
-    g = empty(loc, (0, tilt, turn), s); sk = mat("fskin", "#FBCDB4", rough=.5, sss=.25); pk = mat("petal", rough=.55, sss=.25, sheen=.3)
-    P1, P2 = lin("#F48FB0"), lin("#FCD3DC"); shade = lambda lo, hi: lambda v: P2 + (P1 - P2) * np.clip((v[:, 2] - lo) / (hi - lo), 0, 1)[:, None]
-    for sx in (1, -1):
-        tube([(sx * .08, 0, .5), (sx * .085, -.01, .3), (sx * .085, .02, .13)], .045, sk, g); green = mat("leaf", "#7FB24A", rough=.55, sss=.15)
-        ball((sx * .085, -.04, .09), (.06, .1, .06), green, g); tube([(sx * .085, .04, .1), (sx * .085, .08, .2)], .03, green, g, taper=[1, .1])
-    for ring, n, z, r, l in ((0, 9, .55, .17, .2), (1, 7, .62, .11, .2)):
-        for i in range(n):
-            a = 2 * math.pi * (i + ring * .5) / n
-            blob("skirt", [ell((0, 0, 0), (.105, .035, l), (0, 0, 0))], .01, pk, lambda v: P1 + (P2 - P1) * np.clip(.5 - v[:, 2] / (2 * l), 0, 1)[:, None], g, h=.02).matrix_local = (Euler((0, 0, a + math.pi / 2)).to_matrix().to_4x4()) @ __import__("mathutils").Matrix.Translation((0, -r, z)) @ Euler((-.38, 0, 0)).to_matrix().to_4x4()
-    blob("bodice", [ell((0, 0, .8), (.13, .1, .15)), ell((0, 0, .66), (.12, .1, .1))], .05, pk, lambda v: np.tile(P1, (len(v), 1)), g, h=.015)
-    for i in range(7):
-        a = 2 * math.pi * i / 7; ball((.1 * math.cos(a), .085 * math.sin(a), .93), (.035, .07, .02), mat("leaf", "#7FB24A"), g, rot=(-.7, 0, a - math.pi / 2), seg=16)
+def wing(par, base, ang, l, w, c1, c2, y=.16):
+    """Pointed see-through wing: root at base, tip l away at angle ang, colour c1 at the edge to c2 inside."""
+    T = np.linspace(0, 1, 15); U = np.linspace(-1, 1, 9); v, c = [], []
+    for t in T:
+        for u in U:
+            ww = w * math.sin(math.pi * min(1, t ** .75)) * (1 - .15 * t) + .012 * (1 - t); p = A(t * l, u * ww)
+            v.append((base[0] + p[0] * math.cos(ang) - p[1] * math.sin(ang), y + .1 * t, base[1] + p[0] * math.sin(ang) + p[1] * math.cos(ang)))
+            k = min(1, abs(u) ** 2 * .8 + t ** 3); c.append(lin(c2) * (1 - k) + lin(c1) * k)
+    q = lambda a, b: a * 9 + b; f = [(q(a, b), q(a, b + 1), q(a + 1, b + 1), q(a + 1, b)) for a in range(14) for b in range(8)]
+    new_mesh("wing", v, f, np.array(c), mat("wing", rough=.25, emit=.22, alpha=.78, sheen=.5), par)
+    m = mat("vein", "#FFF3F6", emit=.3, alpha=.8)
+    for u in (-.45, 0, .45): tube([(base[0] + (t * l) * math.cos(ang) - u * w * math.sin(math.pi * t) * math.sin(ang), y + .1 * t - .008, base[1] + (t * l) * math.sin(ang) + u * w * math.sin(math.pi * t) * math.cos(ang)) for t in (.05, .35, .65, .9)], .005, m, par)
+
+
+def giggleblossom(loc, turn=0., L=(.34, -.08, .62), R=(-.34, -.08, .62), eyes="open", look=(0, 0), brows=0., mth="smile", head=(0, 0, 0), s=1., tilt=0.):
+    """Flower fairy with a petal cap; hovers, so loc z is usually above the grass."""
+    g = empty(loc, (0, tilt, turn), s); sk = mat("fskin", "#FBC4B8", rough=.5, sss=.25); fz = mat("fuzz", "#F7A9B4", rough=.8, sss=.2, bump=.5, bscale=70, sheen=.6); pk = mat("petal", rough=.55, sss=.25, sheen=.3); green = mat("leaf", "#9CCB86", rough=.55, sss=.15)
+    P1, P2 = lin("#F2788C"), lin("#FCC9BE")
+    parts = [ell((0, 0, .52), (.23, .2, .26)), ell((0, 0, .74), (.17, .15, .16))]
+    for sx in (1, -1): parts += [cap((sx * .1, 0, .36), (sx * .11, -.01, .16), .095, .085), ell((sx * .11, -.06, .1), (.09, .13, .07))]
     for sx, h in ((1, L), (-1, R)):
-        a, h = A(sx * .11, 0, .87), A(*h); m = (a + h) / 2 + A(sx * .03, .03, -.02); tube([a, m, h], .036, sk, g); ball(h, (.048, .04, .052), sk, g)
-    w = mat("wing", "#FFB9D2", rough=.25, emit=.18, alpha=.55, sheen=.5)
-    for sx in (1, -1): ball((sx * .36, .16, .98), (.3, .012, .17), w, g, rot=(0, sx * -.5, sx * .35)); ball((sx * .3, .16, .7), (.2, .012, .12), w, g, rot=(0, sx * .45, sx * .35))
-    H = empty((0, -.02, 1.23), head, 1, g)
-    at = surf(blob("fairy_head", [ell((0, 0, 0), (.31, .28, .29)), ell((0, -.05, -.12), (.24, .2, .16))], .06, sk, None, H, h=.014))
-    for sx in (1, -1): blob("fear", [cap((sx * .28, .02, -.03), (sx * .46, .06, .08), .06, .012)], .02, sk, None, H, h=.012)
-    hp = [ell((0, .07, .07), (.36, .31, .31))]
-    for a, y in ((-1.0, -.17), (-.35, -.23), (.35, -.23), (1.0, -.17)): hp.append(ell((.27 * math.sin(a), y, .2), (.135, .07, .15), (.35, a * .5, 0)))
-    for sx in (1, -1): hp.append(ell((sx * .29, -.06, -.02), (.06, .1, .2), (0, sx * .1, 0)))
-    blob("fhair", hp, .02, pk, shade(-.25, .3), H, h=.014)
-    for i in range(6): a = i * 1.047; ball((.08 * math.cos(a), .03 + .08 * math.sin(a), .385), (.035, .085, .014), mat("leaf", "#7FB24A"), H, rot=(-.35, 0, a - 1.57), seg=16)
+        a, h = A(sx * .15, 0, .8), A(*h); m = (a + h) / 2 + A(sx * .03, .03, -.03); parts += [cap(a, m, .07, .065), cap(m, h, .065, .06), ell(h, (.075, .065, .08))]
+    blob("fbody", parts, .05, fz, None, g, h=.014)
+    M4 = __import__("mathutils").Matrix
+    for n, l, w, z, q, c in ((8, .2, .1, .88, 1.0, green), (6, .17, .13, .94, .8, None)):
+        for i in range(n):
+            a = 2 * math.pi * (i + (.5 if n == 6 else 0)) / n + math.pi / 2 * (n == 8)
+            o = blob("collar", [ell((0, 0, -l * .55), (w, .022, l * .62))], .01, c or pk, None if c else (lambda v: P2 + (P1 - P2) * np.clip(-v[:, 2] / (1.1 * l), 0, 1)[:, None]), g, h=.014)
+            o.matrix_local = Euler((0, 0, a)).to_matrix().to_4x4() @ M4.Translation((0, -.1, z)) @ Euler((-q, 0, 0)).to_matrix().to_4x4()
     for sx in (1, -1):
-        tube([(0, .03, .38), (sx * .05, 0, .6), (sx * .2, -.03, .68), (sx * .26, -.03, .56)], .011, mat("leaf", "#7FB24A"), H)
-        blob("bell", [ell((sx * .27, -.03, .5), (.058, .058, .075))], .01, mat("bell", "#FFF0B0", emit=1.1), None, H, h=.012)
-        eye(at, sx * .125, -.01, .068, H, look, eyes, "#A2476B"); brow(at, sx * .125, .105, .04, brows, H, mat("fbrow", "#C75B80"), .009); blush(at, sx * .2, -.105, .034, H, "#F58CA0")
-    ball(at(0, -.07)[0], (.02, .018, .016), sk, H, seg=16); mouth(at, 0, -.13, .05, mth, H); return g
+        for an, l, w in ((.55, .72, .2), (-.55, .5, .15)): wing(g, (sx * .08, .78), an if sx > 0 else math.pi - an, l, w, "#F59AC4", "#C5E8C4")
+    H = empty((0, -.02, 1.24), head, 1, g)
+    at = surf(blob("fairy_head", [ell((0, 0, 0), (.35, .3, .29)), ell((0, -.05, -.1), (.3, .23, .18))], .06, sk, None, H, h=.014))
+    hr = [ell((0, .07, .06), (.4, .32, .3))]
+    for a, y in ((-.95, -.19), (-.3, -.26), (.32, -.26), (.95, -.19)): hr.append(ell((.3 * math.sin(a), y, .19), (.13, .07, .13), (.3, a * .7, 0)))
+    for sx in (1, -1): hr += [ell((sx * .36, -.06, -.03), (.07, .12, .15), (0, sx * .2, 0)), ell((sx * .37, 0, -.18), (.07, .12, .09), (0, sx * -.6, 0)), ell((sx * .27, .08, -.24), (.12, .15, .1))]
+    blob("fhair", hr, .02, mat("fhair", "#F593AE", rough=.6, sss=.2, bump=.3, bscale=30, sheen=.4), None, H, h=.015)
+    for i in range(7):
+        a = 2 * math.pi * (i + .5) / 7
+        o = blob("cap", [ell((0, 0, 0), (.18, .03, .2)), ell((0, -.03, -.17), (.15, .03, .05))], .04, pk, lambda v: P1 + (P2 - P1) * np.clip(.35 - v[:, 2] / .3, 0, 1)[:, None], H, h=.015)
+        o.matrix_local = Euler((0, 0, a)).to_matrix().to_4x4() @ M4.Translation((0, -.24, .33)) @ Euler((-1.0, 0, 0)).to_matrix().to_4x4()
+    blob("captop", [ell((0, .02, .4), (.17, .16, .08)), cap((0, 0, .44), (-.05, -.02, .54), .035, .025), cap((0, 0, .44), (.05, .0, .53), .035, .025)], .03, pk, lambda v: np.tile(P1, (len(v), 1)), H, h=.012)
+    for sx in (1, -1):
+        tube([(sx * .04, .02, .42), (sx * .12, 0, .66), (sx * .28, -.03, .76), (sx * .42, -.03, .7)], .013, green, H)
+        ball((sx * .11, 0, .7), (.03, .012, .07), mat("lf2", "#F3C9A8", rough=.6), H, rot=(0, sx * .1, 0), seg=16); ball((sx * .23, -.02, .67), (.03, .012, .06), mat("lf2", "#F3C9A8"), H, rot=(0, sx * .9, 0), seg=16)
+        blob("bell", [ell((sx * .43, -.03, .66), (.055, .055, .06))] + [ell((sx * .43 + .035 * math.cos(q), -.03 + .035 * math.sin(q), .7), (.028, .028, .035)) for q in (0, 1.57, 3.14, 4.71)], .012, mat("bell", "#FFD85A", emit=.7), None, H, h=.01)
+        eye(at, sx * .145, -.01, .082, H, look, eyes, "#D9801F"); brow(at, sx * .145, .125, .045, brows, H, mat("fbrow", "#C75B80"), .01); blush(at, sx * .235, -.115, .042, H, "#F58088")
+    ball(at(0, -.07)[0], (.018, .016, .014), sk, H, seg=16); mouth(at, 0, -.135, .06, mth, H); return g
 
 
-def salju(loc, turn=0., tilt=0., lean=0., eyes="open", look=(0, 0), brows=0., beak=0., L=(.45, -.05, .4), R=(-.45, -.05, .4), s=1.):
+def chillybean(loc, turn=0., tilt=0., lean=0., eyes="open", look=(0, 0), brows=0., beak=0., L=(.45, -.05, .4), R=(-.45, -.05, .4), s=1.):
     """Penguin with the striped scarf."""
-    g = empty(loc, (lean, tilt, turn), s); N, W = lin("#3E5F95"), lin("#FBF8F0"); m = mat("feather", rough=.6, sss=.1, bump=.25, bscale=80, sheen=.3)
+    g = empty(loc, (lean, tilt, turn), s); N, W = lin("#454C5C"), lin("#FBF8F0"); m = mat("feather", rough=.6, sss=.1, bump=.25, bscale=80, sheen=.3)
     def p(v):
         c = np.tile(N, (len(v), 1)); x = np.abs(v[:, 0]); f = v[:, 1] < -.02
         c[f & ((v[:, 0] / .28) ** 2 + ((v[:, 2] - .36) / .33) ** 2 < 1)] = W
         for sx in (1, -1): c[f & (((v[:, 0] - sx * .105) / .15) ** 2 + ((v[:, 2] - .83) / .165) ** 2 < 1)] = W
         return c
-    at = surf(blob("salju", [ell((0, 0, .4), (.36, .31, .38)), ell((0, -.01, .83), (.29, .265, .25))], .1, m, p, g, h=.013))
+    at = surf(blob("chillybean", [ell((0, 0, .4), (.36, .31, .38)), ell((0, -.01, .83), (.29, .265, .25))], .1, m, p, g, h=.013))
     for sx, h in ((1, L), (-1, R)): blob("flip", [cap((sx * .27, 0, .6), h, .075, .045)], .02, m, lambda v: np.tile(N, (len(v), 1)), g, h=.018)
     o = mat("beak", "#F2A23A", rough=.4, sss=.1)
     for sx in (1, -1):
         blob("foot", [ell((sx * .14, -.12, .04), (.11, .16, .045))], .02, o, None, g, h=.018)
-        eye(at, sx * .105, .85, .058, g, look, eyes, "#3A2A20"); brow(at, sx * .105, .955, .035, brows, g, t=.009); blush(at, sx * .19, .77, .03, g)
+        eye(at, sx * .105, .85, .058, g, look, eyes, "#8A5526"); brow(at, sx * .105, .955, .035, brows, g, t=.009); blush(at, sx * .19, .77, .03, g)
     c = at(0, .775)[0]; ball(c, (.075, .1, .03), o, g, rot=(-.12 - beak * .25, 0, 0))
     if beak: ball(c + Vector((0, .01, -.045 * beak)), (.058, .075, .022), mat("beak2", "#D9772E"), g, rot=(.35 * beak, 0, 0))
-    for a, x in ((0, 0), (.5, .04), (-.5, -.04)): tube([(x, 0, 1.05), (x * 1.6, .01, 1.13), (x * 3, .03, 1.18)], .025, mat("navy", "#3E5F95"), g, taper=[1, .8, .1])
+    for a, x in ((0, 0), (.5, .04), (-.5, -.04)): tube([(x, 0, 1.05), (x * 1.6, .01, 1.13), (x * 3, .03, 1.18)], .025, mat("navy", "#454C5C"), g, taper=[1, .8, .1])
     def sc(v):
         a = np.arctan2(v[:, 1], v[:, 0]); q = np.where(v[:, 2] < .52, v[:, 2] * 5, a * 2.4); k = (np.floor(q * 1.6) % 2).astype(bool); return np.where(k[:, None], lin("#D8453E"), lin("#FFF1E2"))
     rg = [A(.31 * math.cos(a), .29 * math.sin(a), .62) for a in np.linspace(0, 2 * math.pi, 19)]
     blob("scarf", [cap(rg[i], rg[i + 1], .068) for i in range(18)] + [cap((.14, -.33, .58), (.17, -.38, .3), .06, .065)], .02, mat("wool", rough=.9, bump=.8, bscale=70, sheen=.4), sc, g, h=.014); return g
 
 
-def batu(loc, turn=0., L=(.66, -.1, .5), R=(-.66, -.1, .5), eyes="open", look=(0, 0), brows=0., mth="smile", foam=False, s=1., tilt=0.):
-    """Mossy rock."""
-    g = empty(loc, (0, tilt, turn), s); m = mat("rock", rough=.9, bump=.9, bscale=22)
+def pebblepuff(loc, turn=0., L=(.66, -.1, .5), R=(-.66, -.1, .5), eyes="open", look=(0, 0), brows=0., mth="smile", foam=False, s=1., tilt=0.):
+    """Round pale boulder with craters and moss patches."""
+    g = empty(loc, (0, tilt, turn), s); m = mat("rock", rough=.9, bump=.7, bscale=22); q = np.random.default_rng(8); D = q.normal(size=(70, 3)); D /= np.linalg.norm(D, axis=1)[:, None]; K = q.uniform(.05, .17, 70)
+    patch = [(A(.45, -.35, .85), .33), (A(-.75, -.25, .45), .3), (A(-.15, -.1, 1.), .24), (A(.95, .1, .2), .25), (A(-.3, .8, .5), .5)]
     def p(v):
-        n = noise(v, 6, 3); c = lin("#8E9187") * (1 + .16 * noise(v, 14, 5))[:, None]
-        k = (n + (v[:, 2] - .78) * 2.6 + np.where(v[:, 1] < -.2, -.35, .3) > .55) | ((n > .75) & (v[:, 2] < .42)); c[k] = lin("#86A544") * (1 + .25 * noise(v[k], 40, 6))[:, None]; return np.clip(c, 0, 1)
-    parts = [ell((0, 0, .55), (.5, .42, .46)), ell((0, .02, .86), (.36, .33, .26))]
-    for sx, h in ((1, L), (-1, R)): parts += [cap((sx * .42, 0, .62), h, .11, .12), ell(h, (.14, .12, .15)), cap((sx * .22, 0, .2), (sx * .23, -.02, .07), .16, .15)]
-    at = surf(blob("batu", parts, .06, m, p, g, h=.017, warp=lambda P: .018 * noise(P, 9, 2) + .008 * noise(P, 24, 8)))
-    for sx in (1, -1): eye(at, sx * .15, .77, .066, g, look, eyes, "#5B4326"); brow(at, sx * .15, .885, .065, brows, g, mat("mossbrow", "#6F8C36", rough=1), .026)
-    mouth(at, 0, .6, .1, mth, g)
-    tube([(.12, 0, 1.08), (.13, -.01, 1.2), (.17, -.02, 1.28)], .012, mat("leaf", "#7FB24A"), g); ball((.2, -.03, 1.3), (.06, .015, .03), mat("leaf", "#7FB24A"), g, rot=(0, -.5, 0), seg=16); ball((.11, -.03, 1.25), (.05, .015, .025), mat("leaf", "#7FB24A"), g, rot=(0, .7, 0), seg=16)
-    if foam: suds([(0, -.02, 1.12, .2), (.2, 0, 1.05, .14), (-.2, 0, 1.05, .15), (.02, 0, 1.33, .11)], g, 11)
+        c = lin("#C6CBC8") * (1 + .1 * noise(v, 14, 5))[:, None]; u = v - A(0, 0, .62); u /= np.linalg.norm(u, axis=1)[:, None]; face = (np.abs(v[:, 0]) < .3) & (v[:, 1] < -.2) & (v[:, 2] > .45) & (v[:, 2] < .92)
+        for d, k in zip(D, K): c[(np.linalg.norm(u - d, axis=1) < k) & ~face] = lin("#949C9E")
+        for d, k in patch:
+            w = np.linalg.norm(u - d / np.linalg.norm(d), axis=1) + .09 * noise(v, 13, 4) < k; c[w] = lin("#7FA044") * (1 + .25 * noise(v[w], 40, 6))[:, None]
+        return np.clip(c, 0, 1)
+    parts = [ell((0, 0, .62), (.55, .48, .54))]
+    for sx, h in ((1, L), (-1, R)): parts += [cap((sx * .47, 0, .64), h, .1, .12), ell(h, (.13, .12, .15)), cap((sx * .22, 0, .2), (sx * .23, -.02, .08), .15, .14), ell((sx * .34, .03, 1.03), (.12, .12, .1))]
+    at = surf(blob("pebblepuff", parts, .05, m, p, g, h=.017, warp=lambda P: .012 * noise(P, 9, 2) + .006 * noise(P, 24, 8)))
+    for sx in (1, -1): eye(at, sx * .17, .76, .088, g, look, eyes, "#D08A22"); brow(at, sx * .17, .91, .06, brows, g, mat("mossbrow", "#6F8C36", rough=1), .026)
+    mouth(at, 0, .59, .095, mth, g)
+    if foam: suds([(0, -.02, 1.2, .2), (.2, 0, 1.13, .14), (-.2, 0, 1.13, .15), (.02, 0, 1.41, .11)], g, 11)
     return g
+
+
+RAIN = ("#F0567E", "#F58A3C", "#FBD04A", "#7CCB6B", "#56B6E8", "#B07BE0")
+
+
+def fin(par, base, ang, l, w, y=0., yaw=0.):
+    """Rainbow fin: a thin fan whose colour bands follow the distance from its root."""
+    def c(v):
+        d = np.linalg.norm(v * A(1.25, 1, 1), axis=1) / l; return np.array([lin(h) for h in RAIN[::-1]])[np.clip(d * 6.2, 0, 5).astype(int)] * (1 - .16 * (np.sin(np.arctan2(v[:, 0], v[:, 2] + .02) * 16) > .6))[:, None]
+    o = blob("fin", [ell((0, 0, l * .52), (w, .03, l * .5)), ell((0, 0, l * .15), (w * .5, .035, l * .2))], .04, mat("finm", rough=.35, sss=.2, emit=.08), c, par, h=.011); o.location = base; o.rotation_euler = (0, ang, yaw); return o
+
+
+def splashyfin(loc, turn=0., eyes="open", look=(0, 0), brows=0., mth="smile", L=(.47, -.2, .5), R=(-.47, -.2, .5), s=1., tilt=0.):
+    """Round teal fish with rainbow fins; blows bubbles."""
+    g = empty(loc, (0, tilt, turn), s); T = lin("#3DB9B9"); q = np.random.default_rng(5); D = [(q.uniform(-.45, .45), q.uniform(.85, 1.12), q.uniform(.02, .045)) for _ in range(16)]
+    def p(v):
+        c = np.tile(T, (len(v), 1)) * (.82 + .3 * np.clip(v[:, 2], 0, 1.1))[:, None]; c[(v[:, 1] < -.05) & ((v[:, 0] / .37) ** 2 + ((v[:, 2] - .3) / .22) ** 2 < 1)] = lin("#F1F2EE")
+        for x, z, k in D:
+            d = np.hypot(v[:, 0] - x, v[:, 2] - z); c[(d < k) & (d > k * .68)] = lin("#9BE3DE")
+        return c
+    m = mat("fishskin", rough=.25, sss=.15, coat=.6)
+    at = surf(blob("splashyfin", [ell((0, 0, .6), (.52, .47, .5)), ell((0, -.45, .62), (.07, .07, .055))], .06, m, p, g, h=.014)); t = mat("teal", "#2FA3A6", rough=.25, sss=.15, coat=.6)
+    for sx, h in ((1, L), (-1, R)):
+        blob("paddle", [cap((sx * .42, -.1, .5), h, .07, .09)], .02, t, None, g, h=.016); blob("ffoot", [ell((sx * .2, -.1, .08), (.12, .15, .09))], .02, t, None, g, h=.016); fin(g, (sx * .47, .02, .72), sx * 1.05, .34, .17, yaw=sx * .5)
+        eye(at, sx * .19, .72, .1, g, look, eyes, "#1F6E86"); brow(at, sx * .19, .88, .05, brows, g, mat("fishbrow", "#1D4F5C"), .014); blush(at, sx * .33, .58, .05, g, "#F2707A")
+    fin(g, (0, -.02, 1.05), 0, .3, .2); fin(g, (.03, .24, .98), .2, .22, .13)
+    tl = [(.15, .42, .45), (.45, .55, .5), (.7, .52, .62), (.74, .5, .82), (.6, .48, .84), (.6, .48, .72)]; tube(tl, .075, t, g, taper=[1.5, 1.2, .9, .7, .5, .3]); fin(g, (.6, .5, .5), 2.1, .26, .13)
+    mouth(at, 0, .5, .08, mth, g); return g
+
+
+def sparklebug(loc, turn=0., eyes="open", look=(0, 0), brows=0., mth="smile", L=(.36, -.22, .5), R=(-.36, -.22, .5), s=1., tilt=0.):
+    """Chubby glow bug: yellow with teal stripes, lamp tail and lamp feelers; hovers."""
+    g = empty(loc, (0, tilt, turn), s); Y, T, C = map(lin, ("#F7BE34", "#2F9C9C", "#FBE49A"))
+    def p(v):
+        c = np.tile(Y, (len(v), 1)); x, y, z = v.T; side = (np.abs(x) > .235 - .1 * (y > .05)) | (y > .1)
+        for z0 in (.36, .56, 1.0): c[side & (np.abs(z - z0 - .12 * (np.abs(x) - .3)) < .045) & (np.abs(x) < .42)] = T
+        c[(y < -.06) & ((x / .2) ** 2 + ((z - .45) / .24) ** 2 < 1)] = C; c[(z > 1.13 + np.abs(x) * 1.6) & (y < .2)] = T
+        for h in (L, R): c[np.linalg.norm(v - A(*h), axis=1) < .1] = T
+        for sx in (1, -1): c[np.linalg.norm(v - A(sx * .15, -.1, .06), axis=1) < .07] = T
+        return c
+    parts = [ell((0, 0, .45), (.32, .28, .34)), ell((0, -.01, .93), (.31, .28, .28)), ell((0, -.06, .84), (.31, .24, .17))]
+    for sx, h in ((1, L), (-1, R)): parts += [cap((sx * .24, -.02, .66), h, .085, .075), cap((sx * .14, 0, .2), (sx * .15, -.03, .08), .11, .1)]
+    at = surf(blob("sparklebug", parts, .06, mat("bugskin", rough=.45, sss=.2, sheen=.2), p, g, h=.014)); lamp = mat("lamp", "#FFD056", rough=.2, emit=1.25); st = mat("stalk", "#C9A03A", rough=.5)
+    for sx in (1, -1):
+        tube([(sx * .1, 0, 1.17), (sx * .14, -.01, 1.32), (sx * .23, -.02, 1.42)], .02, st, g); ball((sx * .25, -.02, 1.5), .115, lamp, g)
+        for an, l, w in ((.75, .52, .13), (.05, .38, .1)): wing(g, (sx * .12, .72), an if sx > 0 else math.pi - an, l, w, "#9ED8E8", "#E4F3EC", y=.24)
+        eye(at, sx * .125, .97, .07, g, look, eyes, "#5B3A1C"); brow(at, sx * .125, 1.09, .035, brows, g, mat("bugbrow", "#2F9C9C"), .012); blush(at, sx * .23, .86, .042, g, "#F2805A")
+    ball((.3, .42, .34), .21, lamp, g); mouth(at, 0, .845, .06, mth, g); return g
 
 
 # ---------- props ----------
@@ -449,34 +517,34 @@ def trail(x0, x1, y=0.):
 
 def panel(n):
     if n == 1:
-        garden(1); tub((1.1, .6, 0), foam=0); tutul((-1.7, 0, .02), turn=.75, mud=.75, eyes="wide", look=(.25, 0), mth="open", L=(.5, -.42, .82), R=(-.42, -.3, .62), lean=.12); bottle((2.35, .1, 0)); return (0, -7.2, 1.6), (.1, 0, 1.12), 42, 4
+        garden(1); tub((1.1, .6, 0), foam=0); munchkin((-1.7, 0, .02), turn=.75, mud=.75, eyes="wide", look=(.25, 0), mth="open", L=(.5, -.42, .82), R=(-.42, -.3, .62), lean=.12); bottle((2.35, .1, 0)); return (0, -7.2, 1.6), (.1, 0, 1.12), 42, 4
     if n == 2:
-        garden(2); tub((0, .5, 0), foam=0); batu((1.55, -.35, 0), turn=-.55, R=(-.62, -.42, 1.12), L=(.62, -.15, .42), brows=-.3, look=(-.35, .1), mth="open"); tutul((-1.5, -.3, 0), turn=.7, mud=.7, look=(.3, 0), L=(.45, -.3, .7)); bottle((.55, -.85, 0)); return (0, -6.6, 1.55), (.05, 0, .98), 42, 3.2
+        garden(2); tub((0, .5, 0), foam=0); pebblepuff((1.55, -.35, 0), turn=-.55, R=(-.62, -.42, 1.12), L=(.62, -.15, .42), brows=-.3, look=(-.35, .1), mth="open"); munchkin((-1.5, -.3, 0), turn=.7, mud=.7, look=(.3, 0), L=(.45, -.3, .7)); bottle((.55, -.85, 0)); return (0, -6.6, 1.55), (.05, 0, .98), 42, 3.2
     if n == 3:
-        garden(3); tub((1.5, .9, 0), foam=0); tutul((0, 0, 0), turn=.18, mud=.55, eyes="open", look=(.6, -.05), brows=-.9, mth="smile", L=(.17, -.52, .74), R=(-.17, -.52, .74), head=(.05, .1, .1)); bottle((.09, -.6, .5), (.1, 0, .1), .95); batu((-2.6, 3.2, 0), turn=3.0); return (.1, -3.7, 1.35), (.1, 0, 1.12), 45, 2.2
+        garden(3); tub((1.5, .9, 0), foam=0); munchkin((0, 0, 0), turn=.18, mud=.55, eyes="open", look=(.6, -.05), brows=-.9, mth="smile", L=(.17, -.52, .74), R=(-.17, -.52, .74), head=(.05, .1, .1)); bottle((.09, -.6, .5), (.1, 0, .1), .95); pebblepuff((-2.6, 3.2, 0), turn=3.0); return (.1, -3.7, 1.35), (.1, 0, 1.12), 45, 2.2
     if n == 4:
-        garden(4); tub((0, 0, 0), foam=1); tutul((-1.55, .25, 0), turn=1.05, mud=.55, eyes="open", look=(.2, -.45), mth="open", brows=.2, L=(.42, -.62, 1.02), R=(-.18, -.72, 1.0), lean=.1)
+        garden(4); tub((0, 0, 0), foam=1); munchkin((-1.55, .25, 0), turn=1.05, mud=.55, eyes="open", look=(.2, -.45), mth="open", brows=.2, L=(.42, -.62, 1.02), R=(-.18, -.72, 1.0), lean=.1)
         bottle((-.62, -.12, 1.42), (0, 2.35, 0), 1.35); s = mat("soap", "#F584B4", rough=.08, coat=1., sss=.3); tube([(-.05, -.12, .88 + .02), (-.08, -.12, .78), (-.02, -.12, .7), (0, -.12, .55)], .075, s, taper=[.9, .7, .8, 1.5]); ball((0, -.12, .74), (.24, .2, .07), s); bubbles(14, (-.5, -.6, .9), (1.2, .4, 1.9), 3); return (.75, -4.1, 1.75), (-.45, 0, 1.0), 44, 2.6
     if n == 5:
-        garden(5); tub((0, 0, 0), foam=1); tutul((0, .1, .22), turn=.1, eyes="shut", mth="open", L=(.62, -.35, 1.18), R=(-.62, -.35, 1.18), head=(-.1, .12, 0)); suds([(0, -.02, 1.98, .15), (.11, 0, 1.92, .1)], None, 2); bubbles(26, (-1.8, -.8, .9), (1.8, .8, 2.7), 5); return (0, -5.1, 1.55), (0, 0, 1.12), 42, 2.8
+        garden(5); tub((0, 0, 0), foam=1); munchkin((0, .1, .22), turn=.1, eyes="shut", mth="open", L=(.62, -.35, 1.18), R=(-.62, -.35, 1.18), head=(-.1, .12, 0)); suds([(0, -.02, 1.98, .15), (.11, 0, 1.92, .1)], None, 2); bubbles(26, (-1.8, -.8, .9), (1.8, .8, 2.7), 5); return (0, -5.1, 1.55), (0, 0, 1.12), 42, 2.8
     if n == 6:
-        garden(6); tub((0, 0, 0), foam=2); tutul((0, .1, .26), turn=-.05, eyes="wide", look=(.05, -.45), brows=.7, mth="O", ears=.5, L=(.55, -.35, 1.12), R=(-.55, -.35, 1.12)); bubbles(24, (-1.9, -.9, .5), (1.9, .8, 2.6), 6); return (.5, -4.8, 1.85), (0, 0, 1.08), 42, 2.8
+        garden(6); tub((0, 0, 0), foam=2); munchkin((0, .1, .26), turn=-.05, eyes="wide", look=(.05, -.45), brows=.7, mth="O", ears=.5, L=(.55, -.35, 1.12), R=(-.55, -.35, 1.12)); bubbles(24, (-1.9, -.9, .5), (1.9, .8, 2.6), 6); return (.5, -4.8, 1.85), (0, 0, 1.08), 42, 2.8
     if n == 7:
-        garden(7); tub((0, .4, 0), foam=3); tutul((0, .1, .92), eyes="wide", look=(-.5, 0), brows=.8, mth="O", ears=.8, L=(.5, .1, .6), R=(-.5, .1, .6)); salju((-2.35, -.2, 0), turn=.85, eyes="wide", look=(.2, .3), beak=1, L=(.45, -.3, .75), R=(-.42, -.25, .8)); melati((2.0, .0, .75), turn=-.7, eyes="wide", look=(-.2, 0), mth="O", brows=.6, L=(.17, -.24, 1.0), R=(-.17, -.24, 1.0)); batu((3.1, 1.0, 0), turn=-.8, brows=-.2, mth="flat", look=(-.2, .1)); bubbles(34, (-3, -1, .6), (3, 1, 3.6), 7, (.04, .16)); return (.2, -8.4, 1.8), (.25, 0, 1.4), 40, 4
+        garden(7); tub((0, .4, 0), foam=3); munchkin((0, .1, .92), eyes="wide", look=(-.5, 0), brows=.8, mth="O", ears=.8, L=(.5, .1, .6), R=(-.5, .1, .6)); chillybean((-2.35, -.2, 0), turn=.85, eyes="wide", look=(.2, .3), beak=1, L=(.45, -.3, .75), R=(-.42, -.25, .8)); giggleblossom((2.0, .0, .75), turn=-.7, eyes="wide", look=(-.2, 0), mth="O", brows=.6, L=(.17, -.24, 1.0), R=(-.17, -.24, 1.0)); pebblepuff((3.1, 1.0, 0), turn=-.8, brows=-.2, mth="flat", look=(-.2, .1)); splashyfin((-3.35, 1.3, 0), turn=.7, eyes="wide", look=(.2, .15), mth="O", brows=.4); sparklebug((-1.9, 1.5, 1.45), turn=.6, eyes="wide", look=(.25, .05), mth="O", brows=.6); bubbles(34, (-3, -1, .6), (3, 1, 3.6), 7, (.04, .16)); return (.2, -8.4, 1.8), (.25, 0, 1.4), 40, 4
     if n == 8:
-        garden(8); tub((.3, 0, .16), tilt=.2, foam=2); tutul((.25, .1, .42), tilt=.2, turn=.55, eyes="wide", look=(.2, 0), brows=.9, mth="O", ears=1., L=(.72, -.35, .9), R=(-.55, -.3, 1.45)); trail(-4.2, -.7); bubbles(20, (-3.6, -.8, .4), (0, .8, 2.4), 8); return (.2, -6.6, 1.25), (.05, 0, 1.12), 38, 3.2
+        garden(8); tub((.3, 0, .16), tilt=.2, foam=2); munchkin((.25, .1, .42), tilt=.2, turn=.55, eyes="wide", look=(.2, 0), brows=.9, mth="O", ears=1., L=(.72, -.35, .9), R=(-.55, -.3, 1.45)); trail(-4.2, -.7); bubbles(20, (-3.6, -.8, .4), (0, .8, 2.4), 8); return (.2, -6.6, 1.25), (.05, 0, 1.12), 38, 3.2
     if n == 9:
-        garden(9); trail(-4.2, 4, .1); salju((-.7, -.45, .38), turn=.7, lean=-.42, eyes="wide", look=(.2, .1), beak=1, brows=.2, L=(.6, -.1, .95), R=(-.6, -.1, .95), s=1.12); suds([(-.9, -.4, .16, .3), (-.2, -.45, .14, .28), (.4, -.4, .12, .24)], None, 21); melati((1.35, .3, .72), turn=-.45, tilt=-.15, look=(-.4, -.3), mth="open", brows=.6, R=(-.42, -.3, .95), L=(.4, -.1, 1.05)); bubbles(24, (-3, -.7, .5), (2.4, .8, 2.7), 9); return (.1, -5.6, 1.4), (.1, 0, 1.18), 38, 2.8
+        garden(9); trail(-4.2, 4, .1); chillybean((-.7, -.45, .38), turn=.7, lean=-.42, eyes="wide", look=(.2, .1), beak=1, brows=.2, L=(.6, -.1, .95), R=(-.6, -.1, .95), s=1.12); suds([(-.9, -.4, .16, .3), (-.2, -.45, .14, .28), (.4, -.4, .12, .24)], None, 21); giggleblossom((1.35, .3, .72), turn=-.45, tilt=-.15, look=(-.4, -.3), mth="open", brows=.6, R=(-.42, -.3, .95), L=(.4, -.1, 1.05)); splashyfin((-2.35, 1.5, 0), turn=.45, eyes="shut", mth="O"); bubbles(24, (-3, -.7, .5), (2.4, .8, 2.7), 9); return (.1, -5.6, 1.4), (.1, 0, 1.18), 38, 2.8
     if n == 10:
-        garden(10); batu((1.55, 0, 0), turn=-.75, look=(-.2, 0), mth="flat", brows=-.1, L=(.62, -.15, .42), R=(-.68, -.35, .62)); tub((-.15, .1, .1), tilt=.12, foam=2); tutul((-.3, .1, .4), tilt=.3, turn=.5, eyes="shut", brows=.9, mth="O", ears=1., L=(.7, -.3, 1.1), R=(-.6, -.2, 1.45)); trail(-4.2, -1.1)
+        garden(10); pebblepuff((1.55, 0, 0), turn=-.75, look=(-.2, 0), mth="flat", brows=-.1, L=(.62, -.15, .42), R=(-.68, -.35, .62)); tub((-.15, .1, .1), tilt=.12, foam=2); munchkin((-.3, .1, .4), tilt=.3, turn=.5, eyes="shut", brows=.9, mth="O", ears=1., L=(.7, -.3, 1.1), R=(-.6, -.2, 1.45)); trail(-4.2, -1.1)
         r = np.random.default_rng(3); [suds([(*p, s)], None, i) for i, (p, s) in enumerate(((( .75, -.3, 1.75), .16), ((1.25, -.2, 2.05), .12), ((.35, -.5, 2.2), .1), ((2.2, -.2, 1.9), .13), ((1.75, -.5, 1.55), .1), ((-1.1, -.4, 2.1), .11)))]; bubbles(18, (-2, -.8, .8), (3, .6, 2.9), 10); return (.4, -6.2, 1.5), (.35, 0, 1.12), 40, 3.2
     if n == 11:
-        garden(11); batu((1.0, .15, 0), turn=-.5, foam=True, look=(-.35, .15), brows=.2, R=(-.72, -.2, .78), L=(.62, -.15, .42)); tutul((-.55, -.1, 0), turn=.4, beard=True, look=(.35, -.1), brows=.9, mth="flat", ears=.6, L=(.16, -.44, .72), R=(-.16, -.44, .72)); bubbles(12, (-2, -.5, .7), (2, .8, 2.4), 11, (.03, .09)); return (.1, -4.7, 1.35), (.15, 0, 1.08), 42, 2.6
-    garden(12); tub((2.75, 1.9, 0), turn=.3, foam=1); lineup(True); bubbles(30, (-3, -.9, .8), (3, 1, 3), 12); return (.1, -7.4, 1.45), (.1, 0, 1.2), 40, 4
+        garden(11); pebblepuff((1.0, .15, 0), turn=-.5, foam=True, look=(-.35, .15), brows=.2, R=(-.72, -.2, .78), L=(.62, -.15, .42)); munchkin((-.55, -.1, 0), turn=.4, beard=True, look=(.35, -.1), brows=.9, mth="flat", ears=.6, L=(.16, -.44, .72), R=(-.16, -.44, .72)); bubbles(12, (-2, -.5, .7), (2, .8, 2.4), 11, (.03, .09)); return (.1, -4.7, 1.35), (.15, 0, 1.08), 42, 2.6
+    garden(12); tub((2.75, 1.9, 0), turn=.3, foam=1); lineup(True); bubbles(30, (-3, -.9, .8), (3, 1, 3), 12); return (0, -8.1, 1.45), (0, 0, 1.22), 40, 4
 
 
 def lineup(wave):
-    u = 1.32; tutul((-1.75, 0, 0), turn=.12, wave=-1 if wave else None, eyes="open", mth="open", R=(-.56, -.22, 1.12) if wave else (-.5, -.1, .55)); melati((-.55, .1, .5), turn=.05, eyes="shut" if wave else "open", mth="open", R=(-.36, -.14, 1.1) if wave else (-.34, -.08, .62)); salju((.55, -.05, 0), turn=-.05, beak=1 if wave else 0, L=(.5, -.12, .82) if wave else (.45, -.05, .4)); batu((1.75, .05, 0), turn=-.12, L=(.68, -.16, 1.1) if wave else (.66, -.1, .5))
+    u = 1.32; munchkin((-1.6, 0, 0), turn=.12, wave=-1 if wave else None, eyes="open", mth="open", R=(-.56, -.22, 1.12) if wave else (-.5, -.1, .55)); giggleblossom((-.42, .15, .5), turn=.05, eyes="shut" if wave else "open", mth="open", R=(-.36, -.14, 1.1) if wave else (-.34, -.08, .62)); chillybean((.62, -.25, 0), turn=-.05, beak=1 if wave else 0, L=(.5, -.12, .82) if wave else (.45, -.05, .4)); pebblepuff((1.62, .1, 0), turn=-.12, L=(.68, -.16, 1.1) if wave else (.66, -.1, .5)); splashyfin((2.8, -.05, 0), turn=-.25, mth="open", L=(.55, -.25, .75) if wave else (.47, -.2, .5), s=.95); sparklebug((-2.85, .1, .55), turn=.25, mth="open", R=(-.4, -.25, .98) if wave else (-.36, -.22, .5), s=.95)
 
 
 def render(path, view, a):
@@ -488,7 +556,7 @@ if __name__ == "__main__":
     if a.what == "panel":
         for n in a.n or range(1, 13): reset(); render(f"{a.out}/panel_{n:02d}.png", panel(n), a)
     elif a.what == "cast":
-        for name, f, z in (("tutul", tutul, .95), ("melati", melati, .95), ("salju", salju, .62), ("batu", batu, .68)):
+        for name, f, z in (("munchkin", munchkin, .95), ("giggleblossom", giggleblossom, .95), ("chillybean", chillybean, .62), ("pebblepuff", pebblepuff, .68), ("splashyfin", splashyfin, .68), ("sparklebug", sparklebug, .85)):
             reset(); f((0, 0, 0), turn=.22); d = 5.3 if z > .8 else 4.0; render(f"{a.out}/{name}.png", ((0, -d, z + .15), (0, 0, z), 50, 16, "#EDE8E0"), a)
     elif a.what == "blend":
         reset(); lineup(False); stage((.1, -7.4, 1.45), (.1, 0, 1.0)); bpy.ops.wm.save_as_mainfile(filepath=os.path.abspath(f"{a.out}/cast.blend"), compress=True)
