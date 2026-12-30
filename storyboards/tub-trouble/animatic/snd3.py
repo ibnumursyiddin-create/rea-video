@@ -96,7 +96,7 @@ f=SAY['again'][0][2]+.1; add(fx,at('again',f+.42),plink(),.55); pops('again',f+.
 pops('enough',.4,6,14,.1); pops('bye',.4,6,12,.1); add(fx,at('bye',LEN['bye']-.9),pop(1100),.5); add(fx,TOTAL-END+.1,whoosh(.4),.3)
 # voices
 def put(k,b,g=1.):
-    x,q=sf.read(f'vo3/{k}.wav'); x=resample(x,int(len(x)*SR/q)); e=np.minimum(1,np.minimum(np.arange(len(x)),np.arange(len(x))[::-1])/400); x=x*e; add(vo,b,x/np.sqrt(np.mean(x[np.abs(x)>.05]**2))*.16,g)
+    x,q=sf.read(f'vb1/{k}.wav'); x=resample(x,int(len(x)*SR/q)); e=np.minimum(1,np.minimum(np.arange(len(x)),np.arange(len(x))[::-1])/400); x=x*e; add(vo,b,x/np.sqrt(np.mean(x[np.abs(x)>.05]**2))*.16,g)
 for i in range(6): put(f'n{i+1}',CUT[i]+.35)
 for n,q in SAY.items():
     for l,a,b in q:

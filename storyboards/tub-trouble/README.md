@@ -1,6 +1,6 @@
-# Oopsy Garden, episode 1: Just One Drop
+# Dillydew Garden
 
-A 3-minute pilot in 24 shots for a 3D children's series. `animatic.mp4` is the film; `index.html` is the full page with copyable prompts.
+A 3D children's series, 3 minutes an episode. `episode-1.mp4` is Just One Drop (24 shots) and `episode-2.mp4` is The Hot Pie (25 shots); `index.html` is the full page with copyable prompts.
 
 ## Characters
 
@@ -64,11 +64,11 @@ Follows anything that shines. The lights glow brighter with excitement and go di
 - Always keep: Chubby yellow body, teal stripes and paws, cream belly, glowing round antennae and a glowing tail, small see-through wings. Hovers.
 - Prompt: Sparklebug, a chubby yellow bug hovering in the air, teal stripes and paws, cream belly, two antennae ending in glowing golden globes, a glowing globe tail, small translucent wings
 
-## Storyboard
+## Episode 1: Just One Drop
 
 ### Shot 1: Berry feast (at 0:28, 6.0 s)
 
-![Shot 1](panels/panel_01.jpg)
+![Episode 1, shot 1](panels/e1_01.jpg)
 
 Munchkin sniffs out a berry bush and eats every berry in reach.
 
@@ -78,7 +78,7 @@ Munchkin sniffs out a berry bush and eats every berry in reach.
 
 ### Shot 2: Sticky paws (at 0:34, 4.3 s)
 
-![Shot 2](panels/panel_02.jpg)
+![Episode 1, shot 2](panels/e1_02.jpg)
 
 Paws stuck together, ears down. Time for a wash.
 
@@ -88,7 +88,7 @@ Paws stuck together, ears down. Time for a wash.
 
 ### Shot 3: A bathtub! (at 0:39, 6.1 s)
 
-![Shot 3](panels/panel_03.jpg)
+![Episode 1, shot 3](panels/e1_03.jpg)
 
 Munchkin trots in, spots the tub under the Rainbow Tree and lights up.
 
@@ -98,7 +98,7 @@ Munchkin trots in, spots the tub under the Rainbow Tree and lights up.
 
 ### Shot 4: The water is warm (at 0:45, 5.3 s)
 
-![Shot 4](panels/panel_04.jpg)
+![Episode 1, shot 4](panels/e1_04.jpg)
 
 Splashyfin floats up beside the tub and invites Munchkin in.
 
@@ -108,7 +108,7 @@ Splashyfin floats up beside the tub and invites Munchkin in.
 
 ### Shot 5: One drop (at 0:50, 5.5 s)
 
-![Shot 5](panels/panel_05.jpg)
+![Episode 1, shot 5](panels/e1_05.jpg)
 
 Pebblepuff gives the rule. Munchkin only has eyes for the bottle.
 
@@ -118,7 +118,7 @@ Pebblepuff gives the rule. Munchkin only has eyes for the bottle.
 
 ### Shot 6: Remember! (at 0:56, 4.3 s)
 
-![Shot 6](panels/panel_06.jpg)
+![Episode 1, shot 6](panels/e1_06.jpg)
 
 Giggleblossom pops up to say it once more, just to be sure.
 
@@ -128,7 +128,7 @@ Giggleblossom pops up to say it once more, just to be sure.
 
 ### Shot 7: Plip (at 1:00, 8.3 s)
 
-![Shot 7](panels/panel_07.jpg)
+![Episode 1, shot 7](panels/e1_07.jpg)
 
 One drop goes in. One tiny puff comes out. Munchkin is not impressed.
 
@@ -139,7 +139,7 @@ One drop goes in. One tiny puff comes out. Munchkin is not impressed.
 
 ### Shot 8: The idea (at 1:08, 5.3 s)
 
-![Shot 8](panels/panel_08.jpg)
+![Episode 1, shot 8](panels/e1_08.jpg)
 
 Munchkin rubs both paws together, ears down, eyes on the soap.
 
@@ -149,7 +149,7 @@ Munchkin rubs both paws together, ears down, eyes on the soap.
 
 ### Shot 9: All of it (at 1:14, 4.8 s)
 
-![Shot 9](panels/panel_09.jpg)
+![Episode 1, shot 9](panels/e1_09.jpg)
 
 The whole bottle goes in: glug, glug, glug.
 
@@ -158,7 +158,7 @@ The whole bottle goes in: glug, glug, glug.
 
 ### Shot 10: King of foam (at 1:19, 7.1 s)
 
-![Shot 10](panels/panel_10.jpg)
+![Episode 1, shot 10](panels/e1_10.jpg)
 
 In the bath at last, all smiles, with a crown of foam.
 
@@ -168,7 +168,7 @@ In the bath at last, all smiles, with a crown of foam.
 
 ### Shot 11: It isn't stopping (at 1:26, 6.1 s)
 
-![Shot 11](panels/panel_11.jpg)
+![Episode 1, shot 11](panels/e1_11.jpg)
 
 Foam climbs over the rim. The smile goes first, then the ears.
 
@@ -178,7 +178,7 @@ Foam climbs over the rim. The smile goes first, then the ears.
 
 ### Shot 12: Snow! (at 1:32, 5.5 s)
 
-![Shot 12](panels/panel_12.jpg)
+![Episode 1, shot 12](panels/e1_12.jpg)
 
 Chillybean thinks winter has come early and jumps for joy.
 
@@ -188,7 +188,7 @@ Chillybean thinks winter has come early and jumps for joy.
 
 ### Shot 13: Foam mountain (at 1:37, 7.3 s)
 
-![Shot 13](panels/panel_13.jpg)
+![Episode 1, shot 13](panels/e1_13.jpg)
 
 Only Munchkin's head is left on top. Giggleblossom sets Chillybean straight.
 
@@ -198,7 +198,7 @@ Only Munchkin's head is left on top. Giggleblossom sets Chillybean straight.
 
 ### Shot 14: A light in the foam (at 1:45, 6.8 s)
 
-![Shot 14](panels/panel_14.jpg)
+![Episode 1, shot 14](panels/e1_14.jpg)
 
 Something glows inside the foam. Sparklebug rises out of it.
 
@@ -208,7 +208,7 @@ Something glows inside the foam. Sparklebug rises out of it.
 
 ### Shot 15: The tub slides (at 1:51, 6.3 s)
 
-![Shot 15](panels/panel_15.jpg)
+![Episode 1, shot 15](panels/e1_15.jpg)
 
 One creak, and the tub shoots off across the soapy grass.
 
@@ -218,7 +218,7 @@ One creak, and the tub shoots off across the soapy grass.
 
 ### Shot 16: Again! Again! (at 1:58, 6.1 s)
 
-![Shot 16](panels/panel_16.jpg)
+![Episode 1, shot 16](panels/e1_16.jpg)
 
 Chillybean belly-slides down the foam trail. Splashyfin blows an even bigger bubble.
 
@@ -228,7 +228,7 @@ Chillybean belly-slides down the foam trail. Splashyfin blows an even bigger bub
 
 ### Shot 17: Look out! (at 2:04, 4.5 s)
 
-![Shot 17](panels/panel_17.jpg)
+![Episode 1, shot 17](panels/e1_17.jpg)
 
 Giggleblossom flies alongside on a puff of foam, shouting ahead.
 
@@ -238,7 +238,7 @@ Giggleblossom flies alongside on a puff of foam, shouting ahead.
 
 ### Shot 18: I am coming (at 2:08, 5.3 s)
 
-![Shot 18](panels/panel_18.jpg)
+![Episode 1, shot 18](panels/e1_18.jpg)
 
 Pebblepuff says three calm words, curls up and rolls.
 
@@ -248,7 +248,7 @@ Pebblepuff says three calm words, curls up and rolls.
 
 ### Shot 19: Pebblepuff does not move (at 2:14, 4.5 s)
 
-![Shot 19](panels/panel_19.jpg)
+![Episode 1, shot 19](panels/e1_19.jpg)
 
 The tub bumps into Pebblepuff and stops dead. Foam flies everywhere.
 
@@ -257,7 +257,7 @@ The tub bumps into Pebblepuff and stops dead. Foam flies everywhere.
 
 ### Shot 20: Sorry (at 2:18, 9.5 s)
 
-![Shot 20](panels/panel_20.jpg)
+![Episode 1, shot 20](panels/e1_20.jpg)
 
 A foam hat each. Munchkin owns up. Pebblepuff has already forgiven it.
 
@@ -268,7 +268,7 @@ A foam hat each. Munchkin owns up. Pebblepuff has already forgiven it.
 
 ### Shot 21: All together (at 2:28, 7.8 s)
 
-![Shot 21](panels/panel_21.jpg)
+![Episode 1, shot 21](panels/e1_21.jpg)
 
 Five friends pitch in. The foam shrinks and floats away as bubbles.
 
@@ -278,7 +278,7 @@ Five friends pitch in. The foam shrinks and floats away as bubbles.
 
 ### Shot 22: One drop, again (at 2:36, 7.1 s)
 
-![Shot 22](panels/panel_22.jpg)
+![Episode 1, shot 22](panels/e1_22.jpg)
 
 The same drop as before. This time Munchkin waits, and the foam comes.
 
@@ -288,7 +288,7 @@ The same drop as before. This time Munchkin waits, and the foam comes.
 
 ### Shot 23: A little is enough (at 2:43, 6.3 s)
 
-![Shot 23](panels/panel_23.jpg)
+![Episode 1, shot 23](panels/e1_23.jpg)
 
 Just the right bath, with Giggleblossom and Pebblepuff beside it.
 
@@ -298,12 +298,265 @@ Just the right bath, with Giggleblossom and Pebblepuff beside it.
 
 ### Shot 24: Wave goodbye (at 2:49, 6.5 s)
 
-![Shot 24](panels/panel_24.jpg)
+![Episode 1, shot 24](panels/e1_24.jpg)
 
 All six friends gather around the tub to say goodbye.
 
 - Camera: Wide, eye level. Slow pull back.
 - Sound: Theme tag, last bubble pops on the final beat
+- All: "Sampai jumpa lagi!" (See you next time!)
+
+## Episode 2: The Hot Pie
+
+### Shot 1: Fresh pie (at 0:28, 6.5 s)
+
+![Episode 2, shot 1](panels/e2_01.jpg)
+
+Giggleblossom shows Pebblepuff the pie she has baked. It is still steaming.
+
+- Camera: Wide, eye level. Slow push in.
+- Sound: Soft bell, faint sizzle
+- Giggleblossom: "Painya sudah matang! Tapi masih panas." (The pie is ready! But it is still hot.)
+
+### Shot 2: Wait for it (at 0:35, 5.1 s)
+
+![Episode 2, shot 2](panels/e2_02.jpg)
+
+Pebblepuff gives the rule, right beside the pie.
+
+- Camera: Medium. Still.
+- Sound: Faint sizzle
+- Pebblepuff: "Tunggu sampai dingin, ya." (Wait until it cools down.)
+
+### Shot 3: Off to call everyone (at 0:40, 5.1 s)
+
+![Episode 2, shot 3](panels/e2_03.jpg)
+
+Giggleblossom flies away. Nobody is watching the pie.
+
+- Camera: Medium, she leaves frame right.
+- Sound: Whoosh
+- Giggleblossom: "Aku panggil teman-teman dulu!" (I will go and call our friends!)
+
+### Shot 4: What is that smell? (at 0:45, 5.5 s)
+
+![Episode 2, shot 4](panels/e2_04.jpg)
+
+The smell drifts through the forest and finds Munchkin.
+
+- Camera: Medium. Slow push in.
+- Sound: Two sniffs, a twinkle
+- Munchkin: "Hmm! Bau apa ini?" (Mmm! What is that smell?)
+
+### Shot 5: A pie! (at 0:51, 5.7 s)
+
+![Episode 2, shot 5](panels/e2_05.jpg)
+
+Munchkin trots in and stops dead at the table.
+
+- Camera: Wide, eye level.
+- Sound: Quick steps, a pop
+- Munchkin: "Wah! Ada pai buah!" (Wow! A fruit pie!)
+
+### Shot 6: So good (at 0:56, 6.5 s)
+
+![Episode 2, shot 6](panels/e2_06.jpg)
+
+Both paws on the table, nose in the steam.
+
+- Camera: Medium. Slow push in.
+- Sound: A long sniff
+- Munchkin: "Harum sekali!" (It smells so good!)
+
+### Shot 7: I want some! (at 1:03, 4.1 s)
+
+![Episode 2, shot 7](panels/e2_07.jpg)
+
+Munchkin can hardly stand still.
+
+- Camera: Medium close.
+- Sound: Small squeak
+- Munchkin: "Aku mau! Aku mau!" (I want some! I want some!)
+
+### Shot 8: But the rule (at 1:07, 5.7 s)
+
+![Episode 2, shot 8](panels/e2_08.jpg)
+
+Munchkin remembers what Pebblepuff said and holds both paws back.
+
+- Camera: Medium. A thought bubble pops up.
+- Sound: Two pops, music slows
+- Munchkin: "Tapi harus menunggu dingin." (But I have to wait until it cools.)
+
+### Shot 9: What are you doing? (at 1:13, 7.7 s)
+
+![Episode 2, shot 9](panels/e2_09.jpg)
+
+Sparklebug flies in and finds Munchkin staring at a pie.
+
+- Camera: Medium.
+- Sound: A clock starts to tick
+- Sparklebug: "Munchkin, sedang apa?" (Munchkin, what are you doing?)
+- Munchkin: "Menunggu pai. Lama sekali!" (Waiting for pie. It takes so long!)
+
+### Shot 10: One, two, ten! (at 1:20, 5.3 s)
+
+![Episode 2, shot 10](panels/e2_10.jpg)
+
+Munchkin tries counting. Three numbers are plenty.
+
+- Camera: Medium close. Slow push in.
+- Sound: Tick, tock
+- Munchkin: "Satu, dua, sepuluh! Sudah?" (One, two, ten! Is it ready?)
+
+### Shot 11: Is it cool yet? (at 1:26, 7.1 s)
+
+![Episode 2, shot 11](panels/e2_11.jpg)
+
+Chillybean asks. Splashyfin looks at the steam and says no.
+
+- Camera: Medium two-shot beside the pie.
+- Sound: Hops, small bubbles
+- Chillybean: "Sudah dingin belum?" (Is it cool yet?)
+- Splashyfin: "Belum! Masih berasap." (Not yet! It is still steaming.)
+
+### Shot 12: Just a little (at 1:33, 5.1 s)
+
+![Episode 2, shot 12](panels/e2_12.jpg)
+
+Nobody is looking now. The sly face comes out.
+
+- Camera: Close-up on Munchkin.
+- Sound: Sly marimba
+- Munchkin: "Sedikit saja, tidak apa-apa." (Just a little bit. It will be fine.)
+
+### Shot 13: Closer (at 1:38, 5.1 s)
+
+![Episode 2, shot 13](panels/e2_13.jpg)
+
+One paw creeps towards the crust. No words, only ticking.
+
+- Camera: Slow push in to the paw.
+- Sound: Ticks that climb in pitch
+
+### Shot 14: Ouch! (at 1:43, 4.5 s)
+
+![Episode 2, shot 14](panels/e2_14.jpg)
+
+The crust is hot. Munchkin jumps back.
+
+- Camera: Medium. A quick shake.
+- Sound: Bonk, a rising yelp, sizzle
+- Munchkin: "Aduh! Panas! Panas!" (Ouch! Hot! Hot!)
+
+### Shot 15: My paw hurts (at 1:47, 5.9 s)
+
+![Episode 2, shot 15](panels/e2_15.jpg)
+
+Munchkin sits down on the grass and holds the sore paw.
+
+- Camera: Medium. Slow push in.
+- Sound: Music returns, small and sad
+- Munchkin: "Aduh, tanganku sakit." (Ow, my paw hurts.)
+
+### Shot 16: Are you all right? (at 1:53, 5.1 s)
+
+![Episode 2, shot 16](panels/e2_16.jpg)
+
+Chillybean comes running. The first question is not about the pie.
+
+- Camera: Medium two-shot.
+- Sound: Four quick steps
+- Chillybean: "Kamu tidak apa-apa?" (Are you all right?)
+
+### Shot 17: Cool water first (at 1:58, 6.1 s)
+
+![Episode 2, shot 17](panels/e2_17.jpg)
+
+Splashyfin sprays cool water on the paw.
+
+- Camera: Medium two-shot. Still.
+- Sound: Running water, a twinkle
+- Splashyfin: "Siram air dulu, ya!" (Cool water first!)
+
+### Shot 18: I could not wait (at 2:04, 8.9 s)
+
+![Episode 2, shot 18](panels/e2_18.jpg)
+
+Munchkin owns up. Pebblepuff does not scold, just offers to wait together.
+
+- Camera: Medium two-shot. Still, let the faces work.
+- Sound: Solo ukulele
+- Munchkin: "Maaf, ya. Aku tidak sabar." (I am sorry. I could not wait.)
+- Pebblepuff: "Tidak apa-apa. Kita tunggu bersama." (That is all right. Let us wait together.)
+
+### Shot 19: Waiting is a game (at 2:13, 6.1 s)
+
+![Episode 2, shot 19](panels/e2_19.jpg)
+
+Pebblepuff rolls, Chillybean slides, Sparklebug cheers.
+
+- Camera: Tracking, medium-wide.
+- Sound: Stony rumble, theme at full speed
+- Sparklebug: "Menunggu bersama itu seru!" (Waiting together is fun!)
+
+### Shot 20: Bubble time (at 2:19, 5.5 s)
+
+![Episode 2, shot 20](panels/e2_20.jpg)
+
+Splashyfin blows a giant bubble and everyone forgets the clock.
+
+- Camera: Wide, eye level.
+- Sound: A stream of pops
+
+### Shot 21: The steam is gone (at 2:25, 5.9 s)
+
+![Episode 2, shot 21](panels/e2_21.jpg)
+
+Giggleblossom looks at the pie. The last bit of steam fades.
+
+- Camera: Medium close on the pie.
+- Sound: Soft whoosh, twinkle
+- Giggleblossom: "Lihat! Asapnya sudah hilang!" (Look! The steam is gone!)
+
+### Shot 22: Time to eat (at 2:31, 5.3 s)
+
+![Episode 2, shot 22](panels/e2_22.jpg)
+
+Pebblepuff says the words everybody has waited for.
+
+- Camera: Medium.
+- Sound: Two bells
+- Pebblepuff: "Sudah dingin. Ayo, makan!" (It is cool now. Let us eat!)
+
+### Shot 23: So yummy! (at 2:36, 6.5 s)
+
+![Episode 2, shot 23](panels/e2_23.jpg)
+
+All six share the pie.
+
+- Camera: Wide, eye level.
+- Sound: Happy munching
+- All: "Enak sekali!" (So yummy!)
+
+### Shot 24: Better when you wait (at 2:43, 6.1 s)
+
+![Episode 2, shot 24](panels/e2_24.jpg)
+
+Munchkin says what the wait was worth.
+
+- Camera: Medium two-shot.
+- Sound: Twinkle
+- Munchkin: "Kalau sabar, rasanya lebih enak!" (It tastes even better when you wait!)
+
+### Shot 25: Wave goodbye (at 2:49, 6.9 s)
+
+![Episode 2, shot 25](panels/e2_25.jpg)
+
+All six wave from the table.
+
+- Camera: Wide. Slow pull back.
+- Sound: Theme tag
 - All: "Sampai jumpa lagi!" (See you next time!)
 
 ## Episodes
@@ -317,6 +570,6 @@ All six friends gather around the tub to say goodbye.
 | Lights Out | Lampu Padam | Dusk falls, Sparklebug's lights go dark, and Munchkin has to admit he is scared. | It's fine to ask for help |
 | The Runaway Kite | Layang-layang Kabur | The kite is stuck in the Rainbow Tree and nobody can reach it alone. | Together we can reach it |
 
-## Rebuild the images
+## Rebuild the films
 
-The characters are cut from the source clips and layered over the village from the first clip. In `animatic/`: `props.py` renders the tub, foam and bottle in Blender, `mjob.py` cuts out the characters, `plate.py` empties the village, `sr.py` sharpens the clips, `script3.py` holds the dialogue, `reckid.py` records it with the open Supertonic 3 voices, turns them into child voices (`kid.py`, `cast.py`) and checks them with Whisper, `plan3.py` times everything, `comp3.py` with `shots.py` and `shots3.py` builds the 24 shots, `snd3.py` makes the soundtrack and `film3.py` writes the hyperframes composition. The source clips and model files are not in the repo. `build.py`, `poses.py` and `cast.blend` hold the earlier Blender stand-ins; only the tub, foam and bottle are still used.
+The characters are cut from the source clips and layered over the village from the first clip. In `animatic/`: `props.py` renders the tub, foam and bottle in Blender, `mjob.py` cuts out the characters, `plate.py` empties the village and `sr.py` sharpens the clips. `script3.py` and `script_e2.py` hold the dialogue. `recsoft.py` records it with the open Supertonic 3 voices, turns them into soft child voices (`soft.py`, `kid.py`) and checks them with Whisper. `plan3.py` and `plan_e2.py` time everything, `comp3.py` and `comp_e2.py` build the shots (`shots.py`, `shots3.py`, `shots_e2.py`), `snd3.py` and `snd_e2.py` make the soundtracks, and `film_d.py` writes the hyperframes composition of either episode. The source clips and model files are not in the repo. `build.py`, `poses.py` and `cast.blend` hold the earlier Blender stand-ins; only the tub, foam and bottle are still used.
