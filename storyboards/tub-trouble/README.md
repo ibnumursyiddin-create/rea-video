@@ -1,6 +1,6 @@
 # Dillydew Garden
 
-A 3D children's series, 3 minutes an episode. `episode-1.mp4` is Just One Drop (24 shots), `episode-2.mp4` is The Hot Pie (25 shots) and `episode-3.mp4` is The Long Thread (26 shots); `index.html` is the full page with copyable prompts.
+A 3D children's series, 3 minutes an episode. `episode-1.mp4` is Just One Drop (24 shots), `episode-2.mp4` is The Hot Pie (25 shots), `episode-3.mp4` is The Long Thread (26 shots) and `episode-4.mp4` is Pebblepuff Is Sleeping (28 shots); `index.html` is the full page with copyable prompts.
 
 ## Characters
 
@@ -820,6 +820,285 @@ There was enough yarn for a scarf that fits everybody.
 - Sound: Theme tag
 - All: "Sampai jumpa lagi!" (See you next time!)
 
+## Episode 4: Pebblepuff Is Sleeping
+
+### Shot 1: Nap time (at 0:28, 5.6 s)
+
+![Episode 4, shot 1](panels/e4_01.jpg)
+
+Pebblepuff yawns, says goodnight and nods off on the spot.
+
+- Camera: Medium. Slow push in.
+- Sound: A long yawn, a small snore
+- Pebblepuff: "Hoaaam! Aku tidur sebentar, ya." (I am going to take a little nap.)
+
+### Shot 2: Hide and seek! (at 0:34, 5.2 s)
+
+![Episode 4, shot 2](panels/e4_02.jpg)
+
+Munchkin has an idea and everybody is in.
+
+- Camera: Medium-wide.
+- Sound: Two happy pops
+- Munchkin: "Ayo, main petak umpet!" (Come on, let us play hide and seek!)
+
+### Shot 3: One, two, three (at 0:39, 5.2 s)
+
+![Episode 4, shot 3](panels/e4_03.jpg)
+
+Giggleblossom closes her eyes and counts out loud.
+
+- Camera: Medium close.
+- Sound: A bell for every number
+- Giggleblossom: "Aku yang jaga! Satu, dua, tiga!" (I will count! One, two, three!)
+
+### Shot 4: Where to hide? (at 0:45, 5.0 s)
+
+![Episode 4, shot 4](panels/e4_04.jpg)
+
+Munchkin runs through the village and finds nothing.
+
+- Camera: Tracking, medium.
+- Sound: Quick steps
+- Munchkin: "Sembunyi di mana, ya?" (Where should I hide?)
+
+### Shot 5: In the tub (at 0:50, 5.0 s)
+
+![Episode 4, shot 5](panels/e4_05.jpg)
+
+Splashyfin drops into the bathtub from Episode 1.
+
+- Camera: Medium.
+- Sound: Falling whistle, a splash
+- Splashyfin: "Aku di dalam bak saja!" (I will hide in the tub!)
+
+### Shot 6: Behind the ball (at 0:55, 5.0 s)
+
+![Episode 4, shot 6](panels/e4_06.jpg)
+
+Chillybean slides in behind the yarn ball from Episode 3.
+
+- Camera: Medium.
+- Sound: Whoosh, bonk
+- Chillybean: "Aku di belakang bola!" (I will hide behind the ball!)
+
+### Shot 7: Up in the leaves (at 1:00, 4.6 s)
+
+![Episode 4, shot 7](panels/e4_07.jpg)
+
+Sparklebug dives into the Rainbow Tree. The lights still show.
+
+- Camera: Medium, high.
+- Sound: Whoosh, rustling leaves
+
+### Shot 8: The best place (at 1:04, 5.0 s)
+
+![Episode 4, shot 8](panels/e4_08.jpg)
+
+Munchkin spots Pebblepuff, big, round and fast asleep.
+
+- Camera: Medium two-shot.
+- Sound: Sly marimba, a snore
+- Munchkin: "Di belakang Pebblepuff saja!" (I will hide behind Pebblepuff!)
+
+### Shot 9: Move over (at 1:09, 5.0 s)
+
+![Episode 4, shot 9](panels/e4_09.jpg)
+
+Munchkin squeezes in behind and pushes a little.
+
+- Camera: Medium. Slow push in.
+- Sound: Three soft boings
+- Munchkin: "Geser sedikit, ya!" (Move over a little!)
+
+### Shot 10: Who is that? (at 1:14, 5.2 s)
+
+![Episode 4, shot 10](panels/e4_10.jpg)
+
+One eye opens, then the other. Munchkin ducks just in time.
+
+- Camera: Medium close.
+- Sound: A low boing, then snoring again
+- Pebblepuff: "Hah? Siapa itu?" (Huh? Who is that?)
+
+### Shot 11: Here I come (at 1:20, 4.8 s)
+
+![Episode 4, shot 11](panels/e4_11.jpg)
+
+Giggleblossom sets off to look for everyone.
+
+- Camera: Tracking, medium.
+- Sound: Whoosh, twinkle
+- Giggleblossom: "Siap atau tidak, aku datang!" (Ready or not, here I come!)
+
+### Shot 12: Found you, Splashyfin (at 1:25, 5.0 s)
+
+![Episode 4, shot 12](panels/e4_12.jpg)
+
+Up pops a very wet fish.
+
+- Camera: Medium two-shot.
+- Sound: Pop, bubbles
+- Giggleblossom: "Splashyfin, ketemu!" (Splashyfin, I found you!)
+
+### Shot 13: Found you, Chillybean (at 1:30, 5.0 s)
+
+![Episode 4, shot 13](panels/e4_13.jpg)
+
+The scarf gave it away.
+
+- Camera: Medium-wide.
+- Sound: Pop, twinkle
+- Chillybean: "Yah, aku ketemu juga!" (Aww, you found me too!)
+
+### Shot 14: Found you, Sparklebug (at 1:35, 5.2 s)
+
+![Episode 4, shot 14](panels/e4_14.jpg)
+
+It is hard to hide when you glow.
+
+- Camera: Medium, high.
+- Sound: Pop, twinkle
+- Sparklebug: "Cahayaku kelihatan, ya?" (Could you see my light?)
+
+### Shot 15: Hooray! (at 1:40, 5.0 s)
+
+![Episode 4, shot 15](panels/e4_15.jpg)
+
+Nobody found Munchkin, and the whole village gets to hear it.
+
+- Camera: Medium. The picture shakes.
+- Sound: Theme at full speed, thumps
+- Munchkin: "Hore! Aku tidak ketemu!" (Hooray! Nobody found me!)
+
+### Shot 16: So noisy! (at 1:45, 4.8 s)
+
+![Episode 4, shot 16](panels/e4_16.jpg)
+
+Pebblepuff shoots into the air.
+
+- Camera: Medium close.
+- Sound: Boing, music stops, bonk
+- Pebblepuff: "Aduh! Berisik sekali!" (Oh! It is so noisy!)
+
+### Shot 17: Runaway friend (at 1:50, 5.2 s)
+
+![Episode 4, shot 17](panels/e4_17.jpg)
+
+Half asleep, Pebblepuff topples over and rolls away.
+
+- Camera: Tracking, medium-wide.
+- Sound: Stony rumble, fast steps
+
+### Shot 18: Bubble brakes (at 1:55, 5.6 s)
+
+![Episode 4, shot 18](panels/e4_18.jpg)
+
+Splashyfin blows a giant bubble and catches him softly.
+
+- Camera: Medium-wide.
+- Sound: Rumble, a soft boing, twinkle
+- Splashyfin: "Tangkap pakai gelembung!" (Catch him with a bubble!)
+
+### Shot 19: Just sleepy (at 2:01, 5.0 s)
+
+![Episode 4, shot 19](panels/e4_19.jpg)
+
+Pebblepuff is not angry. Only very, very tired.
+
+- Camera: Medium close. Slow push in.
+- Sound: A yawn, solo ukulele
+- Pebblepuff: "Aku cuma mau tidur." (I just want to sleep.)
+
+### Shot 20: Too loud (at 2:06, 6.0 s)
+
+![Episode 4, shot 20](panels/e4_20.jpg)
+
+Munchkin owns up.
+
+- Camera: Medium two-shot. Still, let the faces work.
+- Sound: Solo ukulele
+- Munchkin: "Maaf, ya. Suaraku terlalu keras." (I am sorry. I was too loud.)
+
+### Shot 21: Shhh (at 2:12, 5.2 s)
+
+![Episode 4, shot 21](panels/e4_21.jpg)
+
+Giggleblossom has a new game: being quiet.
+
+- Camera: Medium.
+- Sound: Ssst, then almost silence
+- Giggleblossom: "Ssst! Ayo, kita pelan-pelan." (Come, let us be quiet.)
+
+### Shot 22: On tiptoe (at 2:17, 5.2 s)
+
+![Episode 4, shot 22](panels/e4_22.jpg)
+
+One step for every note.
+
+- Camera: Wide, still.
+- Sound: One soft note a step, snoring
+
+### Shot 23: A warm blanket (at 2:22, 5.2 s)
+
+![Episode 4, shot 23](panels/e4_23.jpg)
+
+Chillybean lends the scarf, all of it.
+
+- Camera: Medium.
+- Sound: A soft whoosh, lullaby
+- Chillybean: "Ini selimut hangat." (Here is a warm blanket.)
+
+### Shot 24: Lights down (at 2:27, 5.2 s)
+
+![Episode 4, shot 24](panels/e4_24.jpg)
+
+Sparklebug turns the glow down and the evening comes in.
+
+- Camera: Medium.
+- Sound: Crickets, a falling note
+- Sparklebug: "Aku redupkan lampuku." (I will dim my light.)
+
+### Shot 25: Sleepy too (at 2:33, 5.6 s)
+
+![Episode 4, shot 25](panels/e4_25.jpg)
+
+A yawn is catching.
+
+- Camera: Medium close. Slow push in.
+- Sound: A yawn, crickets, two snores
+- Munchkin: "Hoaaam! Aku juga mengantuk." (I am sleepy too.)
+
+### Shot 26: Good as new (at 2:38, 5.2 s)
+
+![Episode 4, shot 26](panels/e4_26.jpg)
+
+Pebblepuff wakes up happy and ready to play.
+
+- Camera: Medium. Slow push in.
+- Sound: Two bells, bouncy steps
+- Pebblepuff: "Segar sekali! Ayo, main!" (I feel great! Come on, let us play!)
+
+### Shot 27: Quiet for a friend (at 2:44, 5.6 s)
+
+![Episode 4, shot 27](panels/e4_27.jpg)
+
+Munchkin says what the nap was worth.
+
+- Camera: Medium two-shot.
+- Sound: Twinkle
+- Munchkin: "Kalau teman tidur, kita pelan-pelan!" (When a friend is asleep, we are quiet!)
+
+### Shot 28: Wave goodbye (at 2:49, 6.3 s)
+
+![Episode 4, shot 28](panels/e4_28.jpg)
+
+All six, wide awake.
+
+- Camera: Wide. Slow pull back.
+- Sound: Theme tag
+- All: "Sampai jumpa lagi!" (See you next time!)
+
 ## Episodes
 
 | Episode | Indonesian title | Trouble | Lesson |
@@ -833,4 +1112,4 @@ There was enough yarn for a scarf that fits everybody.
 
 ## Rebuild the films
 
-The characters are cut from the source clips and layered over the village from the first clip. In `animatic/`: `props.py` renders the tub, foam and bottle in Blender, `mjob.py` cuts out the characters, `plate.py` empties the village and `sr.py` sharpens the clips. `script3.py`, `script_e2.py` and `script_e3.py` hold the dialogue. `recsoft.py` records it with the open Supertonic 3 voices, turns them into soft child voices (`soft.py`, `kid.py`) and checks them with Whisper. `plan3.py`, `plan_e2.py` and `plan_e3.py` time everything, `comp3.py`, `comp_e2.py` and `comp_e3.py` build the shots (`shots.py`, `shots3.py`, `shots_e2.py`, `shots_e3.py`), `bare.py` takes the scarf off Chillybean, `snd3.py`, `snd_e2.py` and `snd_e3.py` make the soundtracks, and `film_d.py` writes the hyperframes composition of each episode. The source clips and model files are not in the repo. `build.py`, `poses.py` and `cast.blend` hold the earlier Blender stand-ins; only the tub, foam and bottle are still used.
+The characters are cut from the source clips and layered over the village from the first clip. In `animatic/`: `props.py` renders the tub, foam and bottle in Blender, `mjob.py` cuts out the characters, `plate.py` empties the village and `sr.py` sharpens the clips. `script3.py`, `script_e2.py`, `script_e3.py` and `script_e4.py` hold the dialogue. `recsoft.py` records it with the open Supertonic 3 voices, turns them into soft child voices (`soft.py`, `kid.py`) and checks them with Whisper. `plan3.py`, `plan_e2.py`, `plan_e3.py` and `plan_e4.py` time everything, `comp3.py`, `comp_e2.py`, `comp_e3.py` and `comp_e4.py` build the shots (`shots.py`, `shots3.py`, `shots_e2.py`, `shots_e3.py`, `shots_e4.py`), `bare.py` takes the scarf off Chillybean, `sleepy.py` closes Pebblepuff's eyes, `snd3.py`, `snd_e2.py`, `snd_e3.py` and `snd_e4.py` make the soundtracks, and `film_d.py` writes the hyperframes composition of each episode. The source clips and model files are not in the repo. `build.py`, `poses.py` and `cast.blend` hold the earlier Blender stand-ins; only the tub, foam and bottle are still used.

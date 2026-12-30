@@ -1,0 +1,32 @@
+import sys; sys.path.insert(0,'.')
+from plan_e4 import *
+Q=dict(
+yawn=("Nap time","Pebblepuff yawns, says goodnight and nods off on the spot.","Medium. Slow push in.","A long yawn, a small snore","Pebblepuff yawns widely and falls asleep standing on the grass, eyes closed"),
+hide=("Hide and seek!","Munchkin has an idea and everybody is in.","Medium-wide.","Two happy pops","Munchkin beams at Giggleblossom and Chillybean on the grass"),
+count=("One, two, three","Giggleblossom closes her eyes and counts out loud.","Medium close.","A bell for every number","Giggleblossom hovers with closed eyes and counts, smiling"),
+runh=("Where to hide?","Munchkin runs through the village and finds nothing.","Tracking, medium.","Quick steps","Munchkin runs through the village, looking around"),
+tub=("In the tub","Splashyfin drops into the bathtub from Episode 1.","Medium.","Falling whistle, a splash","Splashyfin drops into a round wooden bathtub full of water"),
+ballh=("Behind the ball","Chillybean slides in behind the yarn ball from Episode 3.","Medium.","Whoosh, bonk","Chillybean slides up to a big ball of red and white yarn"),
+tree=("Up in the leaves","Sparklebug dives into the Rainbow Tree. The lights still show.","Medium, high.","Whoosh, rustling leaves","Sparklebug flies up into the leaves of a giant rainbow tree and hides, two glowing lights still visible"),
+idea=("The best place","Munchkin spots Pebblepuff, big, round and fast asleep.","Medium two-shot.","Sly marimba, a snore","Munchkin looks at Pebblepuff, who is asleep with eyes closed"),
+squeeze=("Move over","Munchkin squeezes in behind and pushes a little.","Medium. Slow push in.","Three soft boings","Munchkin peeks out from behind Pebblepuff, who sleeps with eyes closed, and pushes gently"),
+stir=("Who is that?","One eye opens, then the other. Munchkin ducks just in time.","Medium close.","A low boing, then snoring again","Pebblepuff looks around with half-closed sleepy eyes while Munchkin ducks behind"),
+ready=("Here I come","Giggleblossom sets off to look for everyone.","Tracking, medium.","Whoosh, twinkle","Giggleblossom flies through the village, looking for her friends"),
+find1=("Found you, Splashyfin","Up pops a very wet fish.","Medium two-shot.","Pop, bubbles","Giggleblossom hovers beside a wooden bathtub and Splashyfin pops up out of it"),
+find2=("Found you, Chillybean","The scarf gave it away.","Medium-wide.","Pop, twinkle","Chillybean steps out from behind a big ball of red and white yarn; Giggleblossom laughs"),
+find3=("Found you, Sparklebug","It is hard to hide when you glow.","Medium, high.","Pop, twinkle","Sparklebug glows in front of a giant rainbow tree while Giggleblossom laughs"),
+cheer=("Hooray!","Nobody found Munchkin, and the whole village gets to hear it.","Medium. The picture shakes.","Theme at full speed, thumps","Munchkin jumps and cheers loudly behind Pebblepuff, who wakes up with half-closed eyes"),
+wake=("So noisy!","Pebblepuff shoots into the air.","Medium close.","Boing, music stops, bonk","Pebblepuff jumps up startled with wide eyes and a small round mouth"),
+rollp=("Runaway friend","Half asleep, Pebblepuff topples over and rolls away.","Tracking, medium-wide.","Stony rumble, fast steps","Pebblepuff rolls like a ball through the village, chased by Munchkin and Giggleblossom"),
+bubble=("Bubble brakes","Splashyfin blows a giant bubble and catches him softly.","Medium-wide.","Rumble, a soft boing, twinkle","Splashyfin blows a giant bubble; Pebblepuff floats inside it with sleepy half-closed eyes"),
+tired=("Just sleepy","Pebblepuff is not angry. Only very, very tired.","Medium close. Slow push in.","A yawn, solo ukulele","Pebblepuff yawns and looks up with half-closed sleepy eyes"),
+sorry=("Too loud","Munchkin owns up.","Medium two-shot. Still, let the faces work.","Solo ukulele","Munchkin apologises on the grass; Pebblepuff looks on with sleepy eyes"),
+quiet=("Shhh","Giggleblossom has a new game: being quiet.","Medium.","Ssst, then almost silence","Giggleblossom whispers to Sparklebug"),
+tiptoe=("On tiptoe","One step for every note.","Wide, still.","One soft note a step, snoring","Munchkin and Chillybean tiptoe past Pebblepuff, who sleeps with eyes closed; Giggleblossom hovers above"),
+blanket=("A warm blanket","Chillybean lends the scarf, all of it.","Medium.","A soft whoosh, lullaby","Chillybean without a scarf spreads a striped knitted blanket over Pebblepuff, who is asleep"),
+dim=("Lights down","Sparklebug turns the glow down and the evening comes in.","Medium.","Crickets, a falling note","Sparklebug dims the lights at dusk beside Pebblepuff, asleep under a striped blanket"),
+sleepy=("Sleepy too","A yawn is catching.","Medium close. Slow push in.","A yawn, crickets, two snores","Munchkin closes both eyes and falls asleep beside Pebblepuff, who sleeps under a striped blanket at dusk"),
+fresh=("Good as new","Pebblepuff wakes up happy and ready to play.","Medium. Slow push in.","Two bells, bouncy steps","Pebblepuff hops with joy in the morning light, small sparkles around"),
+lesson=("Quiet for a friend","Munchkin says what the nap was worth.","Medium two-shot.","Twinkle","Munchkin smiles beside Pebblepuff and explains"),
+bye=("Wave goodbye","All six, wide awake.","Wide. Slow pull back.","Theme tag","Munchkin, Giggleblossom, Sparklebug, Splashyfin, Chillybean and Pebblepuff wave goodbye"))
+P=[(LEN[n],Q[n][0],Q[n][1],Q[n][2],[("All" if L[k][0]=="Semua" else L[k][0],L[k][3] or L[k][1],L[k][2]) for k,_,_ in SAY[n]],Q[n][3],Q[n][4]) for n in S]
