@@ -1,9 +1,10 @@
-"""film_d.py 1|2 : the hyperframes page of an episode. Soft text without boxes, cream on a gentle shade that fades in with it."""
+"""film_d.py 1|2|3 : the hyperframes page of an episode. Soft text without boxes, cream on a gentle shade that fades in with it."""
 import html,sys
 EP=sys.argv[1]
 if EP=='1': from plan3 import *
-else: from plan_e2 import *
-SRC,MIX,ONE,TWO,NEXT={'1':('story3','mix3','Satu Tetes Saja','Just One Drop','Episode 2: Pai Panas'),'2':('storye2','mixe2','Pai Panas','The Hot Pie','Episode 3: Benang Panjang')}[EP]
+elif EP=='2': from plan_e2 import *
+else: from plan_e3 import *
+SRC,MIX,ONE,TWO,NEXT={'1':('story3','mix3','Satu Tetes Saja','Just One Drop','Episode 2: Pai Panas'),'2':('storye2','mixe2','Pai Panas','The Hot Pie','Episode 3: Benang Panjang'),'3':('storye3','mixe3','Benang Panjang','The Long Thread','Episode 4: Pebblepuff Tidur')}[EP]
 body=[]; tl=[]
 for n in S:
     for k,a,b in SAY[n]:
@@ -28,7 +29,7 @@ for i,k in enumerate(("munchkin","chillybean","giggleblossom","splashyfin","pebb
     body.append(vid(f"cl{i}",f"assets/clips/{k}.mp4",a,d)+f'<div id="nm{i}" class="clip nm" data-start="{a}" data-duration="{d}" data-track-index="2"><div id="nm{i}s" class="in"><b id="nm{i}t">{k.capitalize()}</b><p id="tr{i}">{r[3]}<span>{r[2]}</span></p></div></div>')
     tl.append(f'tl.fromTo("#nm{i}s",{{opacity:0}},{{opacity:1,duration:.4,ease:"sine.out"}},{a+.25:.3f});tl.fromTo("#nm{i}t",{{y:22}},{{y:0,duration:.6,ease:"back.out(1.5)"}},{a+.25:.3f});tl.fromTo("#tr{i}",{{opacity:0,y:12}},{{opacity:1,y:0,duration:.35,ease:"sine.out"}},{a+1.3:.3f});')
 SH='text-shadow:0 2px 3px #3a1e0aa6,0 0 20px #3a1e0acc,0 0 46px #3a1e0a80'
-open({'1':'hf','2':'hf2'}[EP]+'/index.html','w').write(f'''<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Dillydew Garden, episode {EP}</title><script src="assets/gsap.min.js"></script><style>
+open({'1':'hf','2':'hf2','3':'hf3'}[EP]+'/index.html','w').write(f'''<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Dillydew Garden, episode {EP}</title><script src="assets/gsap.min.js"></script><style>
 @font-face{{font-family:Baloo;font-weight:600;src:url(assets/fonts/baloo-2-latin-600-normal.woff2)}}@font-face{{font-family:Baloo;font-weight:800;src:url(assets/fonts/baloo-2-latin-800-normal.woff2)}}
 *{{margin:0;box-sizing:border-box}}html,body{{width:1280px;height:720px;overflow:hidden;background:#000}}#root{{position:relative;width:1280px;height:720px;overflow:hidden;font-family:Baloo;color:#FFF6DF}}
 .scene{{position:absolute;inset:0;width:1280px;height:720px}}video.scene{{object-fit:cover}}

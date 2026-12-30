@@ -1,6 +1,6 @@
 # Dillydew Garden
 
-A 3D children's series, 3 minutes an episode. `episode-1.mp4` is Just One Drop (24 shots) and `episode-2.mp4` is The Hot Pie (25 shots); `index.html` is the full page with copyable prompts.
+A 3D children's series, 3 minutes an episode. `episode-1.mp4` is Just One Drop (24 shots), `episode-2.mp4` is The Hot Pie (25 shots) and `episode-3.mp4` is The Long Thread (26 shots); `index.html` is the full page with copyable prompts.
 
 ## Characters
 
@@ -21,7 +21,7 @@ Always hungry, always first. Every episode starts because Munchkin can't wait, a
 Treats every disaster as a slide. Makes the mess bigger, and is always first to help clean it.
 
 - Voice: Short squeaks and one-word cheers.
-- Always keep: Charcoal back, white belly and face, orange beak and feet, three-feather tuft. The red and white scarf never comes off.
+- Always keep: Charcoal back, white belly and face, orange beak and feet, three-feather tuft. The red and white scarf comes off only once, in Episode 3.
 - Prompt: Chillybean, a round little penguin, charcoal grey back, white face and belly, orange beak and feet, three-feather tuft, red and white striped knitted scarf, amber-brown eyes
 
 ### Giggleblossom: Flower fairy, the worrier
@@ -559,6 +559,267 @@ All six wave from the table.
 - Sound: Theme tag
 - All: "Sampai jumpa lagi!" (See you next time!)
 
+## Episode 3: The Long Thread
+
+### Shot 1: A warm scarf (at 0:28, 5.2 s)
+
+![Episode 3, shot 1](panels/e3_01.jpg)
+
+Chillybean shows off the red and white scarf. One thread hangs loose at the end.
+
+- Camera: Medium. Slow push in.
+- Sound: Twinkle, soft ukulele
+- Chillybean: "Syalku hangat sekali!" (My scarf is so warm!)
+
+### Shot 2: So pretty (at 0:34, 5.0 s)
+
+![Episode 3, shot 2](panels/e3_02.jpg)
+
+Giggleblossom admires it. Chillybean hops with pride.
+
+- Camera: Medium two-shot.
+- Sound: Twinkle, a small squeak
+- Giggleblossom: "Wah, syalmu bagus sekali!" (Wow, your scarf is so pretty!)
+
+### Shot 3: A loose thread! (at 0:39, 5.2 s)
+
+![Episode 3, shot 3](panels/e3_03.jpg)
+
+Munchkin trots in, looks at the scarf and sees only the thread.
+
+- Camera: Medium-wide.
+- Sound: Quick steps, a pop
+- Munchkin: "Eh! Ada benang!" (Oh! A thread!)
+
+### Shot 4: Ask first (at 0:44, 5.2 s)
+
+![Episode 3, shot 4](panels/e3_04.jpg)
+
+Pebblepuff has seen that look before.
+
+- Camera: Medium two-shot. Still.
+- Sound: One low pop
+- Pebblepuff: "Tanya dulu sebelum pegang." (Ask first, before you touch.)
+
+### Shot 5: Only a little one (at 0:49, 5.0 s)
+
+![Episode 3, shot 5](panels/e3_05.jpg)
+
+Nobody is looking. The sly face comes out.
+
+- Camera: Close-up, the scarf end hanging into frame.
+- Sound: Sly marimba, single ticks
+- Munchkin: "Cuma benang kecil, kok." (It is only a little thread.)
+
+### Shot 6: Tug (at 0:54, 4.9 s)
+
+![Episode 3, shot 6](panels/e3_06.jpg)
+
+One paw, one tug. The scarf gets shorter. No words.
+
+- Camera: Same close-up. Hold.
+- Sound: Boing, then the yarn starts to run
+
+### Shot 7: It keeps coming (at 0:59, 5.2 s)
+
+![Episode 3, shot 7](panels/e3_07.jpg)
+
+Yarn piles up in front of a delighted Munchkin.
+
+- Camera: Medium.
+- Sound: Yarn ticks, small pops
+- Munchkin: "Wah! Panjang sekali!" (Wow! It is so long!)
+
+### Shot 8: Off we go (at 1:04, 5.7 s)
+
+![Episode 3, shot 8](panels/e3_08.jpg)
+
+Munchkin runs with the yarn. There is always more of it.
+
+- Camera: Tracking, medium-wide.
+- Sound: Theme at full speed, quick steps
+- Munchkin: "Hore! Benangnya tidak habis-habis!" (Hooray! The thread never ends!)
+
+### Shot 9: Why does it tickle? (at 1:10, 5.7 s)
+
+![Episode 3, shot 9](panels/e3_09.jpg)
+
+Chillybean giggles. The scarf is getting shorter by the second.
+
+- Camera: Medium. Slow push in.
+- Sound: Yarn ticks, squeaky giggles
+- Chillybean: "Hihi! Kok geli, ya?" (Hee hee! Why does it tickle?)
+
+### Shot 10: Round the village (at 1:16, 6.2 s)
+
+![Episode 3, shot 10](panels/e3_10.jpg)
+
+Round the houses, round the tree and back again.
+
+- Camera: Wide, still.
+- Sound: A whoosh for every lap
+
+### Shot 11: Stuck! (at 1:22, 4.9 s)
+
+![Episode 3, shot 11](panels/e3_11.jpg)
+
+Splashyfin floats by and gets wound up like a parcel.
+
+- Camera: Medium.
+- Sound: Two boings, small bubbles
+- Splashyfin: "Eh! Aku tersangkut!" (Hey! I am stuck!)
+
+### Shot 12: Who did this? (at 1:27, 4.9 s)
+
+![Episode 3, shot 12](panels/e3_12.jpg)
+
+Now Giggleblossom is caught too.
+
+- Camera: Medium.
+- Sound: Boing
+- Giggleblossom: "Siapa yang menarik benang ini?" (Who is pulling this thread?)
+
+### Shot 13: Follow that yarn (at 1:32, 5.0 s)
+
+![Episode 3, shot 13](panels/e3_13.jpg)
+
+Sparklebug finds one end and follows it.
+
+- Camera: Tracking, medium.
+- Sound: Twinkle, a soft whoosh
+- Sparklebug: "Aku ikuti benangnya!" (I will follow the thread!)
+
+### Shot 14: What a tangle (at 1:37, 6.5 s)
+
+![Episode 3, shot 14](panels/e3_14.jpg)
+
+The whole village is one big web, with Munchkin in the middle.
+
+- Camera: Wide. Slow push in.
+- Sound: Music stops, one long boing
+- Munchkin: "Aduh! Semuanya terlilit!" (Oh no! Everything is tangled!)
+
+### Shot 15: My scarf! (at 1:43, 5.0 s)
+
+![Episode 3, shot 15](panels/e3_15.jpg)
+
+The last stitch slips away.
+
+- Camera: Medium. Slow push in.
+- Sound: Zip, pop, a falling note
+- Chillybean: "Syalku! Syalku hilang!" (My scarf! My scarf is gone!)
+
+### Shot 16: So cold (at 1:48, 4.5 s)
+
+![Episode 3, shot 16](panels/e3_16.jpg)
+
+Without a scarf even a sunny day is chilly.
+
+- Camera: Medium close.
+- Sound: Wind, teeth chattering
+- Chillybean: "Dingin sekali!" (It is so cold!)
+
+### Shot 17: Oh (at 1:53, 5.5 s)
+
+![Episode 3, shot 17](panels/e3_17.jpg)
+
+Munchkin looks at the yarn in one paw and works it out.
+
+- Camera: Medium. Slow push in.
+- Sound: Solo ukulele, small and sad
+- Munchkin: "Jadi, ini benang syalmu?" (So this thread is your scarf?)
+
+### Shot 18: I did not ask (at 1:58, 8.5 s)
+
+![Episode 3, shot 18](panels/e3_18.jpg)
+
+Munchkin owns up. Chillybean asks for help, not for blame.
+
+- Camera: Medium two-shot. Still, let the faces work.
+- Sound: Solo ukulele
+- Munchkin: "Maaf, ya. Aku tidak tanya dulu." (I am sorry. I did not ask first.)
+- Chillybean: "Bantu aku, ya?" (Will you help me?)
+
+### Shot 19: Roll it up (at 2:07, 5.2 s)
+
+![Episode 3, shot 19](panels/e3_19.jpg)
+
+Pebblepuff has a plan, and the first small ball is already growing.
+
+- Camera: Medium two-shot.
+- Sound: Theme returns, yarn ticks
+- Pebblepuff: "Ayo, kita gulung bersama." (Come, let us wind it up together.)
+
+### Shot 20: Best winder in the village (at 2:12, 5.7 s)
+
+![Episode 3, shot 20](panels/e3_20.jpg)
+
+Pebblepuff curls up and rolls, and the yarn winds itself on.
+
+- Camera: Tracking, medium-wide.
+- Sound: Stony rumble, theme at full speed
+
+### Shot 21: Follow my light (at 2:18, 5.0 s)
+
+![Episode 3, shot 21](panels/e3_21.jpg)
+
+Sparklebug finds the yarn in every dark corner.
+
+- Camera: Tracking, medium.
+- Sound: Twinkle, a soft whoosh
+- Sparklebug: "Ikuti cahayaku!" (Follow my light!)
+
+### Shot 22: One giant ball (at 2:23, 5.2 s)
+
+![Episode 3, shot 22](panels/e3_22.jpg)
+
+All the yarn is back, in a ball bigger than Chillybean.
+
+- Camera: Medium-wide.
+- Sound: Bonk, pops
+- Splashyfin: "Wah, bolanya besar sekali!" (Wow, what a big ball!)
+
+### Shot 23: Knit it again (at 2:28, 6.7 s)
+
+![Episode 3, shot 23](panels/e3_23.jpg)
+
+Two needles, a little fairy magic, and the scarf grows back.
+
+- Camera: Medium.
+- Sound: Needles clicking, a twinkle
+- Giggleblossom: "Sekarang, kita rajut lagi!" (Now, let us knit it again!)
+
+### Shot 24: Warm again (at 2:35, 5.7 s)
+
+![Episode 3, shot 24](panels/e3_24.jpg)
+
+Chillybean hops for joy.
+
+- Camera: Medium. Slow push in.
+- Sound: Whoosh, twinkles
+- Chillybean: "Hangat lagi! Terima kasih!" (Warm again! Thank you!)
+
+### Shot 25: May I? (at 2:40, 8.7 s)
+
+![Episode 3, shot 25](panels/e3_25.jpg)
+
+This time Munchkin asks first, and the answer is yes.
+
+- Camera: Medium two-shot. Still.
+- Sound: Soft pop, twinkle
+- Munchkin: "Boleh aku pegang syalmu?" (May I touch your scarf?)
+- Chillybean: "Boleh! Terima kasih sudah bertanya." (You may! Thank you for asking.)
+
+### Shot 26: Room for six (at 2:49, 6.6 s)
+
+![Episode 3, shot 26](panels/e3_26.jpg)
+
+There was enough yarn for a scarf that fits everybody.
+
+- Camera: Wide. Slow pull back.
+- Sound: Theme tag
+- All: "Sampai jumpa lagi!" (See you next time!)
+
 ## Episodes
 
 | Episode | Indonesian title | Trouble | Lesson |
@@ -572,4 +833,4 @@ All six wave from the table.
 
 ## Rebuild the films
 
-The characters are cut from the source clips and layered over the village from the first clip. In `animatic/`: `props.py` renders the tub, foam and bottle in Blender, `mjob.py` cuts out the characters, `plate.py` empties the village and `sr.py` sharpens the clips. `script3.py` and `script_e2.py` hold the dialogue. `recsoft.py` records it with the open Supertonic 3 voices, turns them into soft child voices (`soft.py`, `kid.py`) and checks them with Whisper. `plan3.py` and `plan_e2.py` time everything, `comp3.py` and `comp_e2.py` build the shots (`shots.py`, `shots3.py`, `shots_e2.py`), `snd3.py` and `snd_e2.py` make the soundtracks, and `film_d.py` writes the hyperframes composition of either episode. The source clips and model files are not in the repo. `build.py`, `poses.py` and `cast.blend` hold the earlier Blender stand-ins; only the tub, foam and bottle are still used.
+The characters are cut from the source clips and layered over the village from the first clip. In `animatic/`: `props.py` renders the tub, foam and bottle in Blender, `mjob.py` cuts out the characters, `plate.py` empties the village and `sr.py` sharpens the clips. `script3.py`, `script_e2.py` and `script_e3.py` hold the dialogue. `recsoft.py` records it with the open Supertonic 3 voices, turns them into soft child voices (`soft.py`, `kid.py`) and checks them with Whisper. `plan3.py`, `plan_e2.py` and `plan_e3.py` time everything, `comp3.py`, `comp_e2.py` and `comp_e3.py` build the shots (`shots.py`, `shots3.py`, `shots_e2.py`, `shots_e3.py`), `bare.py` takes the scarf off Chillybean, `snd3.py`, `snd_e2.py` and `snd_e3.py` make the soundtracks, and `film_d.py` writes the hyperframes composition of each episode. The source clips and model files are not in the repo. `build.py`, `poses.py` and `cast.blend` hold the earlier Blender stand-ins; only the tub, foam and bottle are still used.

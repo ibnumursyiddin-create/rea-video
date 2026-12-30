@@ -1,8 +1,9 @@
 # recsoft.py : every line of both episodes in the chosen soft, cheerful child voice (style B). Records all lines, checks them, then records again only those that were not clear, and keeps the best take.
 # In episode 1 no line outgrows its place in the finished picture (vo3 holds the lengths the picture was made for).
-from soft import *; import soft, script3, script_e2
+from soft import *; import soft, script3, script_e2, importlib
 B=STY['B']; SIX=('Munchkin','Chillybean','Giggleblossom','Pebblepuff','Splashyfin','Sparklebug'); J=[]
-for M,out,old in((script3,'vb1','vo3'),(script_e2,'vb2',None)):
+PAIR=[(importlib.import_module(sys.argv[1]),sys.argv[2],None)] if len(sys.argv)>2 else [(script3,'vb1','vo3'),(script_e2,'vb2',None)]   # recsoft.py script_e3 vb3 records one later episode
+for M,out,old in PAIR:
     os.makedirs(out,exist_ok=True)
     for k,v in M.L.items():
         if not old and k in('n1','n2','n3','n4','n5','n6','h1'): continue
