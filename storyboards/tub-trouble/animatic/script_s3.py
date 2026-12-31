@@ -1,0 +1,29 @@
+# Episode 3, gentle version. line id: (who, spoken, English subtitle, shown text or None)
+import script_s1 as _1
+NAME=_1.NAME
+L={k:_1.L[k] for k in ('n1','n2','n3','n4','n5','n6','h1')}
+L.update(
+ a1=('Chillybean','Syalku hangat sekali.','My scarf is so warm.',None),
+ a2=('Giggleblossom','Wah, syalmu bagus sekali.','Wow, your scarf is so pretty.',None),
+ a3=('Munchkin','Eh, ada benang.','Oh, a thread.',None),
+ a4=('Pebblepuff','Tanya dulu sebelum pegang.','Ask first, before you touch.',None),
+ b1=('Munchkin','Cuma benang kecil, kok.','It is only a little thread.',None),
+ b2=('Munchkin','Wah, panjang sekali.','Wow, it is so long.',None),
+ b3=('Munchkin','Benangnya tidak habis-habis.','The thread never ends.',None),
+ b4=('Chillybean','Hihi, kok geli, ya?','Hee hee, why does it tickle?',None),
+ c1=('Splashyfin','Eh, aku tersangkut.','Oh, I am stuck.',None),
+ c2=('Giggleblossom','Siapa yang menarik benang ini?','Who is pulling this thread?',None),
+ c3=('Sparklebug','Aku ikuti benangnya, ya.','I will follow the thread.',None),
+ c4=('Munchkin','Aduh, semuanya terlilit.','Oh dear, everything is tangled.',None),
+ d1=('Chillybean','Lho, syalku mana?','Oh, where is my scarf?',None),
+ d2=('Chillybean','Dingin, ya.','It is chilly.',None),
+ d3=('Munchkin','Jadi, ini benang syalmu?','So this thread is your scarf?',None),
+ e1=('Munchkin','Maaf, ya. Aku tidak tanya dulu.','I am sorry. I did not ask first.',None),
+ e2=('Chillybean','Bantu aku, ya?','Will you help me?',None),
+ e3=('Pebblepuff','Ayo, kita gulung bersama.','Come, let us wind it up together.',None),
+ f1=('Sparklebug','Ikuti cahayaku, ya.','Follow my light.',None),
+ f2=('Splashyfin','Wah, bolanya besar sekali.','Wow, what a big ball.',None),
+ f3=('Giggleblossom','Sekarang, kita rajut lagi.','Now, let us knit it again.',None),
+ g1=('Chillybean','Hangat lagi. Terima kasih.','Warm again. Thank you.',None),
+ g2=('Munchkin','Boleh aku pegang syalmu?','May I touch your scarf?',None),
+ g3=('Chillybean','Boleh. Terima kasih sudah bertanya.','You may. Thank you for asking.',None),)

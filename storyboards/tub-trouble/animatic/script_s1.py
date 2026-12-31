@@ -1,0 +1,37 @@
+# who: (voice, pitch, speed)
+SLOW=.84
+V={'Narator':(1,1.0,.98),'Munchkin':(3,1.30,1.0),'Chillybean':(0,1.42,1.08),'Giggleblossom':(2,1.2,1.05),'Splashyfin':(4,1.34,1.05),'Pebblepuff':(7,.95,.85),'Sparklebug':(1,1.48,1.05)}
+V={k:(a,b,c*SLOW) for k,(a,b,c) in V.items()}
+# line id: (who, spoken, English subtitle, shown text or None)
+L=dict(
+ n1=('Narator','Ini Mancikin. Selalu lapar.','Always hungry.','Selalu lapar.'),
+ n2=('Narator','Ini Cilibin. Suka meluncur.','Loves to slide.','Suka meluncur.'),
+ n3=('Narator','Ini Gigelblosom. Tawanya bikin bunga mekar.','Her giggle makes flowers bloom.','Tawanya bikin bunga mekar.'),
+ n4=('Narator','Ini Splesyifin. Jago bikin gelembung.','The best bubble maker.','Jago bikin gelembung.'),
+ n5=('Narator','Ini Pebelpaf. Tenang, tapi suka menggelinding.','Calm, but loves to roll.','Tenang, tapi suka menggelinding.'),
+ n6=('Narator','Dan ini Sparkelbag. Selalu bersinar.','Always glowing.','Selalu bersinar.'),
+ a1=('Munchkin','Nyam, nyam. Beri ini manis sekali.','Yum, yum! These berries are so sweet!',None),
+ a2=('Munchkin','Aduh, tanganku lengket semua.','Oh no! My paws are all sticky.',None),
+ a3=('Munchkin','Wah, ada bak mandi.','Wow, a bathtub!',None),
+ b1=('Splashyfin','Airnya hangat. Ayo, mandi.','The water is warm. Come on, bath time.',None),
+ b2=('Pebblepuff','Sabunnya satu tetes saja.','Just one drop of soap.',None),
+ b3=('Giggleblossom','Ingat, ya. Satu tetes.','Remember. One drop.',None),
+ c1=('Munchkin','Satu tetes. Tes.','One drop. Plip.',None),
+ c2=('Munchkin','Hmm, busanya cuma sedikit.','Hmm, that is only a little foam.',None),
+ c3=('Munchkin','Kalau lebih banyak, pasti lebih seru.','More must be even more fun.',None),
+ d1=('Munchkin','Enak sekali. Aku raja busa.','This feels so good. I am the foam king.',None),
+ d2=('Munchkin','Eh, busanya tambah banyak, ya?','Oh, is the foam still growing?',None),
+ d3=('Chillybean','Wah, ada salju. Lembut sekali.','Wow, snow. It is so soft.',None),
+ d4=('Giggleblossom','Itu bukan salju. Itu busa.','That is not snow. That is foam.',None),
+ d5=('Sparklebug','Halo, aku ada di dalam busa.','Hello, I am inside the foam.',None),
+ e1=('Munchkin','Wah, baknya jalan sendiri.','Wow, the tub is moving on its own.',None),
+ e2=('Chillybean','Asyik, meluncur lagi.','Yay, sliding again.',None),
+ e3=('Giggleblossom','Hati-hati, ya. Pelan-pelan.','Careful now. Nice and slow.',None),
+ e4=('Pebblepuff','Tenang. Aku datang.','Stay calm. I am coming.',None),
+ f1=('Munchkin','Maaf, ya. Aku tidak mendengarkan.','I am sorry. I did not listen.',None),
+ f2=('Pebblepuff','Tidak apa-apa. Topinya bagus.','That is all right. Nice hat.',None),
+ g1=('Splashyfin','Ayo, kita bereskan bersama.','Come on, let us clean up together.',None),
+ g2=('Munchkin','Kali ini, satu tetes saja.','This time, just one drop.',None),
+ g3=('Munchkin','Sedikit saja sudah cukup.','A little is enough.',None),
+ h1=('Semua','Sampai jumpa lagi.','See you next time.',None))
+NAME={'Mancikin':'Munchkin','Cilibin':'Chillybean','Gigelblosom':'Giggleblossom','Splesyifin':'Splashyfin','Pebelpaf':'Pebblepuff','Sparkelbag':'Sparklebug'}
