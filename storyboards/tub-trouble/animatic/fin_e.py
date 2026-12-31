@@ -19,4 +19,4 @@ with ThreadPoolExecutor(3) as ex:
         B.append(m)
         if len(B)==24: [p.stdin.write(o.tobytes()) for o in ex.map(look,B)]; n+=24; B=[]
     [p.stdin.write(o.tobytes()) for o in ex.map(look,B)]; n+=len(B)
-p.stdin.close(); p.wait(); import os; os.replace(out.replace('.mp4','_.mp4'),out); print('film',k,n,flush=True)
+p.stdin.close(); p.wait(); import os; assert n==8640 and p.returncode==0,('incomplete film',n); os.replace(out.replace('.mp4','_.mp4'),out); print('film',k,n,flush=True)

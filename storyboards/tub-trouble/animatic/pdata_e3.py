@@ -1,0 +1,30 @@
+import sys; sys.path.insert(0,'.')
+from plan_e3 import *
+Q=dict(
+proud=("A warm scarf","Chillybean shows off the red and white scarf. One thread hangs loose at the end.","Medium. Slow push in.","Twinkle, soft ukulele","Chillybean stands proudly in a striped scarf, one loose thread hanging from its end"),
+praise=("So pretty","Giggleblossom admires it. Chillybean hops with pride.","Medium two-shot.","Twinkle, a small squeak","Giggleblossom hovers beside Chillybean and admires the striped scarf"),
+spot=("A loose thread!","Munchkin trots in, looks at the scarf and sees only the thread.","Medium-wide.","Quick steps, a pop","Munchkin leans towards Chillybean and stares at a loose thread on the scarf"),
+rule=("Ask first","Pebblepuff has seen that look before.","Medium two-shot. Still.","One low pop","Pebblepuff speaks calmly to Munchkin, who sits on the grass"),
+tempt=("Only a little one","Nobody is looking. The sly face comes out.","Close-up, the scarf end hanging into frame.","Sly marimba, single ticks","Munchkin rubs both paws together with a sly look; the end of a knitted scarf and one loose thread hang nearby"),
+pull=("Tug","One paw, one tug. The scarf gets shorter. No words.","Same close-up. Hold.","Boing, then the yarn starts to run","Munchkin pulls a red and white thread and the knitted scarf above gets shorter"),
+long=("It keeps coming","Yarn piles up in front of a delighted Munchkin.","Medium.","Yarn ticks, small pops","Munchkin sits behind a growing heap of red and white yarn, delighted"),
+runy=("Off we go","Munchkin runs with the yarn. There is always more of it.","Tracking, medium-wide.","Theme at full speed, quick steps","Munchkin runs through the village trailing a long red and white yarn"),
+tickle=("Why does it tickle?","Chillybean giggles. The scarf is getting shorter by the second.","Medium. Slow push in.","Yarn ticks, squeaky giggles","Chillybean wriggles and laughs while the striped scarf unravels into a long yarn"),
+around=("Round the village","Round the houses, round the tree and back again.","Wide, still.","A whoosh for every lap","Munchkin runs laps through the village; red and white yarn winds around cottages and a giant tree"),
+stuck=("Stuck!","Splashyfin floats by and gets wound up like a parcel.","Medium.","Two boings, small bubbles","Splashyfin is wrapped in red and white yarn"),
+who=("Who did this?","Now Giggleblossom is caught too.","Medium.","Boing","Giggleblossom hovers on a puff of cloud, wrapped in red and white yarn"),
+follow=("Follow that yarn","Sparklebug finds one end and follows it.","Tracking, medium.","Twinkle, a soft whoosh","Sparklebug flies along a floating red and white yarn"),
+web=("What a tangle","The whole village is one big web, with Munchkin in the middle.","Wide. Slow push in.","Music stops, one long boing","Munchkin sits in a village covered in red and white yarn; Giggleblossom, Splashyfin and Pebblepuff are wrapped in it"),
+bare=("My scarf!","The last stitch slips away.","Medium. Slow push in.","Zip, pop, a falling note","Chillybean without a scarf looks down in surprise as the last bit of yarn slips away"),
+cold=("So cold","Without a scarf even a sunny day is chilly.","Medium close.","Wind, teeth chattering","Chillybean without a scarf shivers while small snowflakes drift past"),
+oh=("Oh","Munchkin looks at the yarn in one paw and works it out.","Medium. Slow push in.","Solo ukulele, small and sad","Munchkin sits on the grass, sad, holding a red and white yarn"),
+sorry=("I did not ask","Munchkin owns up. Chillybean asks for help, not for blame.","Medium two-shot. Still, let the faces work.","Solo ukulele","Munchkin apologises to Chillybean, who has no scarf; yarn lies on the grass between them"),
+gather=("Roll it up","Pebblepuff has a plan, and the first small ball is already growing.","Medium two-shot.","Theme returns, yarn ticks","Pebblepuff smiles beside a small ball of red and white yarn, Sparklebug above"),
+wind=("Best winder in the village","Pebblepuff curls up and rolls, and the yarn winds itself on.","Tracking, medium-wide.","Stony rumble, theme at full speed","Pebblepuff rolls through the village while yarn winds around the round body; Munchkin runs behind and Sparklebug flies above"),
+light=("Follow my light","Sparklebug finds the yarn in every dark corner.","Tracking, medium.","Twinkle, a soft whoosh","Sparklebug glows brightly and leads Splashyfin along a red and white yarn"),
+big=("One giant ball","All the yarn is back, in a ball bigger than Chillybean.","Medium-wide.","Bonk, pops","A giant ball of red and white yarn stands between Splashyfin, Munchkin and Chillybean, who has no scarf"),
+knit=("Knit it again","Two needles, a little fairy magic, and the scarf grows back.","Medium.","Needles clicking, a twinkle","Giggleblossom knits a long striped scarf with two wooden needles, a ball of yarn beside her"),
+warm=("Warm again","Chillybean hops for joy.","Medium. Slow push in.","Whoosh, twinkles","Chillybean hops with joy in the striped scarf, small sparkles around"),
+ask=("May I?","This time Munchkin asks first, and the answer is yes.","Medium two-shot. Still.","Soft pop, twinkle","Munchkin asks politely and then reaches a paw towards the striped scarf of Chillybean"),
+bye=("Room for six","There was enough yarn for a scarf that fits everybody.","Wide. Slow pull back.","Theme tag","Munchkin, Giggleblossom, Sparklebug, Splashyfin, Chillybean and Pebblepuff share one very long striped scarf"))
+P=[(LEN[n],Q[n][0],Q[n][1],Q[n][2],[("All" if L[k][0]=="Semua" else L[k][0],L[k][3] or L[k][1],L[k][2]) for k,_,_ in SAY[n]],Q[n][3],Q[n][4]) for n in S]

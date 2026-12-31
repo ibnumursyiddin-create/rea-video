@@ -48,3 +48,11 @@ NEW={1:dict(
  bubble=("Bubble cushion","Splashyfin blows a big bubble and catches Pebblepuff softly.","Medium-wide.","A long breath, twinkle","Splashyfin blows a giant bubble; Pebblepuff floats inside it with sleepy half-closed eyes"),
  sorry=("Too loud","Munchkin owns up. Pebblepuff is not angry, only sleepy.","Medium two-shot. Still, let the faces work.","Slow music box","Munchkin apologises on the grass; Pebblepuff looks on with sleepy eyes"),
  fresh=("Good as new","Pebblepuff wakes up happy and ready to play.","Medium. Slow push in.","Twinkles","Pebblepuff sways with joy in the morning light, small sparkles around"))}
+# sound notes of shots whose picture text stays the same, matched to the calm soundtrack
+SND={1:dict(berry="Music box",sticky="Music box",rule="Music box, quieter",drop="A single soft plink",pour="Three soft glugs, bubbles",bath="Music box, bubble pops",snow="Music box",lost="Soft twinkles, a breath of air",ride="Gentle air",sorry="Slow music box, a twinkle",clean="Bubble pops, a twinkle",again="A single plink, then soft pops",enough="Music box, bubble pops",bye="Music box, bubble pops"),
+2:dict(baked="Twinkle",told="Music box",sniff="Twinkle",found="Soft steps",must="Music box, slower",ask="Twinkle",check="Music box",water="Running water, soft bubbles",sorry="Slow music box",gone="Twinkle",ready="Music box",eat="Soft pops, a twinkle",bye="Music box, a twinkle"),
+3:dict(proud="Twinkle, music box",spot="Soft steps",rule="Music box",long="Small pops",follow="Twinkle",oh="Slow music box",sorry="Slow music box, a twinkle",gather="Music box",big="Twinkle",knit="Soft clicks, a twinkle",ask="Twinkle",bye="Music box, a twinkle"),
+4:dict(hide="Twinkle",find1="Twinkle",find2="Twinkle",find3="Twinkle",quiet="Music box, very quiet",tiptoe="One soft note a step, a small snore",blanket="A breath of air, a small snore",dim="A few twinkles, a small snore",sleepy="A yawn, a small snore",bye="Music box, a twinkle")}
+_load=load
+def load(e):
+    p=importlib.import_module(f'plan_s{e}'); P,o=_load(e); return [(*r[:5],SND[e].get(n,r[5]),r[6]) for n,r in zip(p.S,P)],o

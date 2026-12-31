@@ -22,7 +22,7 @@ class Seg:
         while s.i<k:
             ok,m=s.c.read(); s.i+=1; s.m=m if ok else s.m
         return s.m.astype('f4')
-E=[]; NM=('munchkin','chillybean','giggleblossom','splashyfin','pebblepuf','sparklebug')
+E=[]; NM=('munchkin','chillybean','giggleblossom','splashyfin','pebblepuff','sparklebug')
 for i,k in enumerate(NM): E.append((CUT_[i],lambda k=k,i=i:Clip(f'hf/assets/clips/{k}.mp4',CUT_[i+1]-CUT_[i]+X))) if 0 else None
 import importlib; _p=importlib.import_module('plan_s'+EP); CUT,TITLE,CARD,S,TOTAL,END,O=[getattr(_p,k) for k in ('CUT','TITLE','CARD','S','TOTAL','END','O')]
 for i,k in enumerate(NM): E.append((CUT[i],lambda k=k,i=i:Clip(f'hf/assets/clips/{k}.mp4',CUT[i+1]-CUT[i]+X)))
